@@ -1,0 +1,24 @@
+## Cookies
+### Create Cookies from Form Data
+```
+// Loop through all of the input elements, and create a name/value pair using the input's ID for the name.
+formData.querySelectorAll('input').forEach( input => {
+    document.cookie = input.id + '=' + input.value;
+});
+```
+### Convert Cookies to JSON
+```
+let cookieObj = {};
+// Split the cookies string by the ';' character and create an array of strings containing name/value pairs.
+document.cookie.split(';').map( cookie = (cookie) => { 
+    // Find the position of the the first '=' character in each array value.
+    let firstEqualsCharacter = cookie.indexOf('=');
+    // Create a 'name' variable with the value of the first half of the cookie string.
+    let name = cookie.substring(0, firstEqualsCharacter).trim();
+    // Create a 'value' variable with the value of the second half of the cookie string.
+    let value = cookie.substring(firstEqualsCharacter+1, cookie.length).trim();
+    // Add the name and value variables to the cookie object.
+    cookieObj = {...cookieObj, [`${name}`]: value};
+});
+console.log(cookieObj);
+```
