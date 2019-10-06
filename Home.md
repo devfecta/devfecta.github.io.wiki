@@ -1,1 +1,10 @@
-Welcome to the devfecta.github.io wiki!
+# DevFecta Wiki
+## Snippets
+* HTML
+* CSS
+* JavaScript
+* jQuery
+* Angular
+* React
+* PHP
+* MySQL
