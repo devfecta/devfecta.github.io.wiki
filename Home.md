@@ -2,7 +2,7 @@
 ## Snippets
 * HTML
 * CSS
-* JavaScript
+* [JavaScript](/devfecta/devfecta.github.io/wiki/JavaScript)
 * jQuery
 * Angular
 * React
