@@ -9,7 +9,7 @@ formData.querySelectorAll('input').forEach( input => {
 ### Convert Cookies to JSON
 ```
 let cookieObj = {};
-// Split the cookies string by the ';' character and create an array of strings containing name/value pairs.
+// If there is more than one cookie. Split the cookies string by the ';' character and create an array of strings containing name/value pairs.
 document.cookie.split(';').map( cookie = (cookie) => { 
     // Find the position of the the first '=' character in each array value.
     let firstEqualsCharacter = cookie.indexOf('=');
