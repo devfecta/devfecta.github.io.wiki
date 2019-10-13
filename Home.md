@@ -4,7 +4,7 @@
 * CSS
 * [JavaScript](/devfecta/devfecta.github.io/wiki/JavaScript)
 * jQuery
-* Angular
+* [Angular](/devfecta/devfecta.github.io/wiki/Anuglar)
 * React
 * PHP
 * MySQL
