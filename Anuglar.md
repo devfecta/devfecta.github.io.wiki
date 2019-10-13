@@ -45,6 +45,31 @@ ng serve --open  <-- Must be in the app folder to run this command.
 ```
 ng add @angular/material  <-- dependency name material.angular.io
 ```
-# Angular Directives
+# Components (View Model)
+## Create a Component
+```
+ng generate component <component-name>
+```
+## Generated Files
+* component-name.component.css
+* component-name.component.html
+* component-name.component.spec.ts
+* component-name.component.ts
+### Files Used to Implement a Component
+* app.component.html <-- <component-name></component-name> or which ever component file you're using it in.
+* app.module.ts  <-- import { ComponentName } from './component-name/component-name.component'; or which ever module file you're using it in.
+
+# Services (Model)
+## Create a Service
+```
+ng generate service <service-name>
+```
+## Generated Files
+* service-name.service.spec.ts
+* service-name.service.ts
+### Files Used to Implement a Component
+* component-name.component.ts <-- import { ServiceName } from '../service-name.service';
+
+# Angular Directives (View Model)
 *ngFor  
 *ngIf
