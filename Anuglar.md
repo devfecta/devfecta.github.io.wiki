@@ -21,7 +21,7 @@ npm --version
 ## Install Angular
 ```
 npm install @angular/cli  <-- Locally
-npm install -g @angular/cli  <-- Globally
+sudo npm install -g @angular/cli  <-- Globally
 ```
 ## Create a New Angular App
 ```
