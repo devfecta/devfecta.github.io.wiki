@@ -86,7 +86,7 @@ import { HttpClientModule } from '@angular/common/http';
     ]
 })
 ```
-### <component-name>.component.ts
+### \<component-name\>.component.ts
 ```
 import { Component, OnInit } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
