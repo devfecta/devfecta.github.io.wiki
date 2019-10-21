@@ -51,10 +51,10 @@ ng add @angular/material  <-- dependency name material.angular.io
 ng generate component <component-name>
 ```
 ## Generated Files
-* component-name.component.css
-* component-name.component.html
-* component-name.component.spec.ts
-* component-name.component.ts
+* <component-name>.component.css
+* <component-name>.component.html
+* <component-name>.component.spec.ts
+* <component-name>.component.ts
 ### Files Used to Implement a Component
 * app.component.html <-- <component-name></component-name> or which ever component file you're using it in.
 * app.module.ts  <-- import { ComponentName } from './component-name/component-name.component'; or which ever module file you're using it in.
@@ -65,11 +65,43 @@ ng generate component <component-name>
 ng generate service <service-name>
 ```
 ## Generated Files
-* service-name.service.spec.ts
-* service-name.service.ts
+* <service-name>.service.spec.ts
+* <service-name>.service.ts
 ### Files Used to Implement a Component
 * component-name.component.ts <-- import { ServiceName } from '../service-name.service';
 
 # Angular Directives (View Model)
 *ngFor  
 *ngIf
+
+# Http Requests
+## Modules to Import for Making Server Requests
+### app.module.ts
+```
+import { HttpClientModule } from '@angular/common/http';
+
+@NgModule({
+    imports: [
+        HttpClientModule
+    ]
+})
+```
+### <component-name>.component.ts
+```
+import { Component, OnInit } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+
+export class ComponentName implements OnInit {
+    myObject: object;
+
+    constructor(private http: HttpClient) { }
+
+    ngOnInit(): void {
+        this.http.get<Object>(urlToData).subscribe(
+            data => {
+                this.myObject = data;
+            }
+        )
+    }
+}
+```
