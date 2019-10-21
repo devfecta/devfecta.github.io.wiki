@@ -105,3 +105,15 @@ export class ComponentName implements OnInit {
     }
 }
 ```
+# Pipes
+## Create a Pipe
+```
+ng generate pipe <pipe-name>
+```
+## Generated Files
+* <pipe-name>.pipe.spec.ts
+* <pipe-name>.pipe.ts
+### Files Used to Implement a Component
+* component-name.component.ts <-- import { ServiceName } from '../service-name.service';
+### Files Used to Implement a Component
+* app.module.ts  <-- Is updated with an import and a new declaration.
