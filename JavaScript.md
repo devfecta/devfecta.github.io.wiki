@@ -1,4 +1,27 @@
-## Cookies
+# Arrays
+## Looping Arrays
+### .forEach()
+```
+array.forEach(function(item, index, array) {}, <The value for 'this'>)
+// Brings into the function the value of each item in the array.
+array.forEach(<functionName>(<arrayItemValue>) {
+    <arrayItemValue>
+})
+//  Brings into the function the value and index of each item in the array.
+array.forEach(<functionName>(<arrayItemValue>, <arrayIndex>) {
+    <arrayItemValue> <arrayIndex> 
+})
+// Changes the values in the array.
+array.forEach(<functionName>(<arrayItemValue>, <arrayIndex>, <arrayIterated>) {
+    <arrayIterated>[<arrayIndex>] = <arrayItemValue> + <aValue>
+})
+```
+### .map()
+### .filter()
+### .reduce
+
+
+# Cookies
 ### Create Cookies from Form Data
 ```
 // Loop through all of the input elements, and create a name/value pair using the input's ID for the name.
