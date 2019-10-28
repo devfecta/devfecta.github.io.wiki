@@ -21,15 +21,15 @@ anArray.forEach(<functionName>(<arrayItemValue>, <arrayIndex>, <arrayIterated>) 
 ```
 anArray.map(function(item, index, array) {}, <The value for 'this'>)
 
-// Brings into the function the value of each item in the array.
+// Brings into the function the value of each item in the array, and returns a new array.
 anArray.map(<functionName>(<arrayItemValue>) {
     return <arrayItemValue>
 })
-//  Brings into the function the value and index of each item in the array.
+//  Brings into the function the value and index of each item in the array, and returns a new array.
 anArray.map(<functionName>(<arrayItemValue>, <arrayIndex>) {
     return <arrayItemValue> + ' ' + <arrayIndex> 
 })
-// Changes the values in the array.
+// Changes the values in the array, and returns a new array.
 anArray.map(<functionName>(<arrayItemValue>, <arrayIndex>, <arrayIterated>) {
     return <arrayIterated>[<arrayIndex>] = <arrayItemValue> + <aValue>
 })
