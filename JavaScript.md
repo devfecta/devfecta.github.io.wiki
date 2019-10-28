@@ -2,21 +2,38 @@
 ## Looping Arrays
 ### .forEach()
 ```
-array.forEach(function(item, index, array) {}, <The value for 'this'>)
+anArray.forEach(function(item, index, array) {}, <The value for 'this'>)
+
 // Brings into the function the value of each item in the array.
-array.forEach(<functionName>(<arrayItemValue>) {
+anArray.forEach(<functionName>(<arrayItemValue>) {
     <arrayItemValue>
 })
 //  Brings into the function the value and index of each item in the array.
-array.forEach(<functionName>(<arrayItemValue>, <arrayIndex>) {
-    <arrayItemValue> <arrayIndex> 
+anArray.forEach(<functionName>(<arrayItemValue>, <arrayIndex>) {
+    <arrayItemValue> + ' ' +  <arrayIndex> 
 })
 // Changes the values in the array.
-array.forEach(<functionName>(<arrayItemValue>, <arrayIndex>, <arrayIterated>) {
+anArray.forEach(<functionName>(<arrayItemValue>, <arrayIndex>, <arrayIterated>) {
     <arrayIterated>[<arrayIndex>] = <arrayItemValue> + <aValue>
 })
 ```
 ### .map()
+```
+anArray.map(function(item, index, array) {}, <The value for 'this'>)
+
+// Brings into the function the value of each item in the array.
+anArray.map(<functionName>(<arrayItemValue>) {
+    return <arrayItemValue>
+})
+//  Brings into the function the value and index of each item in the array.
+anArray.map(<functionName>(<arrayItemValue>, <arrayIndex>) {
+    return <arrayItemValue> + ' ' + <arrayIndex> 
+})
+// Changes the values in the array.
+anArray.map(<functionName>(<arrayItemValue>, <arrayIndex>, <arrayIterated>) {
+    return <arrayIterated>[<arrayIndex>] = <arrayItemValue> + <aValue>
+})
+```
 ### .filter()
 ### .reduce
 
