@@ -108,7 +108,7 @@ export class ComponentName implements OnInit {
 ```
 # Pipes
 Pipes are a way to write display-value transformations that you can declare in your HTML. A pipe takes in data as input and transforms it to a desired output. 
-## Create a Pipe
+## Create a Custom Pipe
 ```
 ng generate pipe <pipe-name>
 ```
