@@ -60,6 +60,7 @@ ng generate component <component-name>
 * app.module.ts  <-- import { ComponentName } from './component-name/component-name.component'; or which ever module file you're using it in.
 
 # Services (Model)
+A service is an instance of a class that can be made available to any part of your application using Angular's dependency injection system. Services are the place where you share data between parts of your application.
 ## Create a Service
 ```
 ng generate service <service-name>
@@ -106,6 +107,7 @@ export class ComponentName implements OnInit {
 }
 ```
 # Pipes
+Pipes are a way to write display-value transformations that you can declare in your HTML. A pipe takes in data as input and transforms it to a desired output. 
 ## Create a Pipe
 ```
 ng generate pipe <pipe-name>
