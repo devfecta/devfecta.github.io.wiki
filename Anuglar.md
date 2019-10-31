@@ -20,14 +20,14 @@ npm --version
 ```
 ## Install Angular
 ```
-npm install @angular/cli  <-- Locally
-sudo npm install -g @angular/cli  <-- Globally
+npm install @angular/cli  <-- Install Package Locally
+sudo npm install -g @angular/cli  <-- Install Package Globally
 ```
 ## Create a New Angular App
 ```
-ng new my-app  <-- Hit enter for the default settings.
+ng new <my-app>  <-- Hit enter for the default settings.
 
-cd my-app
+cd <my-app>
 ```
 ## Create and Recreate the node_modules Directory
 ```
