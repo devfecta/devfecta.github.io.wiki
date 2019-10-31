@@ -2,11 +2,12 @@
 ```
 npm install
 ```
-### Install a Package for Production and Development
+### Install a Package
+For development and the package will get pushed to production.
 ```
 npm install <package-name> --save
 ```
-###  Install a Package just for Development
+Just for the development environment.
 ```
 npm install <package-name> --save-dev
 ```
