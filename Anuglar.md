@@ -119,3 +119,23 @@ ng generate pipe <pipe-name>
 * \<component-name\>.component.ts <-- import { ServiceName } from '../service-name.service';
 ### Files Used to Implement a Component
 * app.module.ts  <-- Is updated with an import and a new declaration.
+
+# Binding
+### Style Binding
+```
+<h1 [style.box-shadow]>
+```
+### Attribute Binding
+```
+<h1 [title]> or <h1 [attr.title]>
+```
+### Property Binding
+```
+<h1 [innerHtml]>
+```
+### Class Binding
+```
+<h1 [class.active]="1">
+
+<h1 [class.active]="item == selectedItem"> <-- with comparison
+```
