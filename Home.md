@@ -1,11 +1,15 @@
 # DevFecta Wiki
+* [Amazon Web Services](/devfecta/devfecta.github.io/wiki/Amazon-Web-Service)
+* [Angular](/devfecta/devfecta.github.io/wiki/Anuglar)
+* [CSS](/devfecta/devfecta.github.io/wiki/CSS)
+* [Git Cheat Sheet](/devfecta/devfecta.github.io/wiki/Git-Cheat-Sheet)
 * HTML
-* CSS
 * [JavaScript](/devfecta/devfecta.github.io/wiki/JavaScript)
 * jQuery
-* [NPM](/devfecta/devfecta.github.io/wiki/NPM)
-* [TypeScript](/devfecta/devfecta.github.io/wiki/TypeScript)
-* [Angular](/devfecta/devfecta.github.io/wiki/Anuglar)
-* React
-* PHP
 * MySQL
+* [NPM](/devfecta/devfecta.github.io/wiki/NPM)
+* [PHP](/devfecta/devfecta.github.io/wiki/PHP)
+* [Postman](/devfecta/devfecta.github.io/wiki/Postman)
+* [React]
+* [TypeScript](/devfecta/devfecta.github.io/wiki/TypeScript)
+* [WordPress](/devfecta/devfecta.github.io/wiki/WordPress)
