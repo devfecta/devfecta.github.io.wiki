@@ -1,5 +1,5 @@
 # DevFecta Wiki
-* [Amazon Web Services](/devfecta/devfecta.github.io/wiki/Amazon-Web-Service)
+* [Amazon Web Services](/devfecta/devfecta.github.io/wiki/Amazon-Web-Services)
 * [Angular](/devfecta/devfecta.github.io/wiki/Anuglar)
 * [CSS](/devfecta/devfecta.github.io/wiki/CSS)
 * [Git Cheat Sheet](/devfecta/devfecta.github.io/wiki/Git-Cheat-Sheet)
