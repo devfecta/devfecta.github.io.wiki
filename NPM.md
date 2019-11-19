@@ -1,3 +1,7 @@
+### Update NPM
+```
+sudo npm install -g npm
+```
 ### Install node_modules Folder
 ```
 npm install
