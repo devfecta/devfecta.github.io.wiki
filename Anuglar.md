@@ -39,7 +39,9 @@ npm install @angular/cli  <-- Installs a specific module dependency listed in th
 ```
 ### Starting the Ng Server
 ```
-ng serve --open  <-- Must be in the app folder to run this command.
+ng serve -o  <-- Must be in the app folder to run this command.
+
+ng serve --poll=2000 -o <-- Use poll if the hot-reload isn't working.
 ```
 ## Adds Support for an External Library
 ```
