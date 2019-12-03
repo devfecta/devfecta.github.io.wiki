@@ -30,3 +30,11 @@ sudo npm install -g n
 sudo n stable
 ```
 Once updated close the terminal window to see the change.
+### Install Express and Express Generator
+```
+npm install express --view=pug --save
+
+npx express-generator
+
+npm install
+```
