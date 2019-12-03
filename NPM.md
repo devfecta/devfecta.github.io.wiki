@@ -1,6 +1,6 @@
 ### Update NPM
 ```
-sudo npm install -g npm
+sudo npm install -g npm OR sudo npm install npm@latest -g
 ```
 ### Install node_modules Folder
 ```
@@ -20,3 +20,13 @@ Doesn't install a package in the project folder.
 ```
 npm install -g <package-name>
 ```
+### Update NodeJS
+Latest Stable Version
+```
+sudo npm cache clean -f
+
+sudo npm install -g n
+
+sudo n stable
+```
+Once updated close the terminal window to see the change.
