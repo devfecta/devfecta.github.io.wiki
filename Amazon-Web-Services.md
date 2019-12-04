@@ -22,7 +22,7 @@ Create functions that are called my the API Gateway endpoints.
 ## API Gateway/Endpoint
 Create/Build an API, preferably HTTP API
 1. Select an Integration Type
--- Lambda
+   - Lambda
 2. Select the name of the Lambda method
 3. Give the API a name
 4. Select the HTTP Method the Lambda method will use
