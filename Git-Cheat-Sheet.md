@@ -93,3 +93,29 @@ git push --delete origin <tag name>
 ```
 git tag -d <tag name>
 ```
+## Bundle
+### Bundling a Branch
+```
+git bundle create <bundle-name>.bundle <branch/name>
+```
+### Clone a Bundle
+```
+git clone <bundle-name>.bundle
+
+git checkout <branch/name>
+```
+### Move Bundle the Master Branch
+```
+git branch -m master
+```
+### Disconnect the Master Branch from the Origin
+```
+git remote remove origin
+```
+#### Push Bundle to Repository
+```
+git add .
+git commit -m "<message>"
+git remote add origin <remote repository URL>
+git push origin master
+```
