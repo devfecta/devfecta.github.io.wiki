@@ -141,3 +141,8 @@ ng generate pipe <pipe-name>
 
 <h1 [class.active]="item == selectedItem"> <-- with comparison
 ```
+# Production Build
+For GitHub Pages
+```
+ng build --prod --output-path docs --base-href "https://kkelm.github.io/<repository-name>/"
+```
