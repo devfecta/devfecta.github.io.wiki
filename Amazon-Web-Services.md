@@ -49,3 +49,23 @@ Deploy Static Website to Amazon S3 from Github Repository
   - Enter **index.html** for the Default Root Object
 4. Click Create Distribution, and wait about 15 minutes for CloudFront to generate the distribution
 *When the process is complete you will have a CloudFront Domain Name like, http://abc123xyz.cloudfrount.net that points to the bucket.*
+### Setup AWS CodeBuild
+1. Click Create Build Project
+2. Enter information for the following:
+  - Enter a Project Name *<bucket-name>-codebuild*
+  - Select **GitHub** for a Source Provider
+  - Select **Connect using OAuth**, if not connected already
+  - Click **Connect to Github**
+  - Click **Repository in my Github Account**
+  - Check the box for **Rebuild Every Time a Code Change is Pushed to this Repository** under Webhook
+  - Select **PUSH** for the Event Type
+  - Set Branch Filter to *master*
+  - Select **Manage Image** for the Environment Image
+  - Select **Ubuntu** for the Operating System
+  - Select **Standard** for the Runtime, or whatever is specific to the framework the website is using
+  - Select **aws/codebuild/standard:1.0** for the Image or the runtime version you are using
+  - Select **New Service Role** for Service Role
+  - Enter a Role Name codebuild-<bucket-name>-service-role
+  - Select **Use A buildspec File**
+  - Uncheck CloudWatch Logs to save space
+3. Click Create build project
