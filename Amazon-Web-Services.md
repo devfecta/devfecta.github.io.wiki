@@ -68,4 +68,24 @@ Deploy Static Website to Amazon S3 from Github Repository
   - Enter a Role Name codebuild-<bucket-name>-service-role
   - Select **Use A buildspec File**
   - Uncheck CloudWatch Logs to save space
-3. Click Create build project
+3. Click Create Build Project
+### Create a Webhook File
+1. Create a file named *buildspec.yml* in the root of your repository
+2. Copy this code into it:
+```
+version: 0.1
+phases:
+    install:
+        commands:
+        - npm install
+        - npm run build
+        - aws s3 sync dist s3://<bucket-name> --delete
+```
+  - *You may need to alter this file so it gets ran when the repository has been updated.*
+### Add Role Permissions
+Add S3 full access permission to role *codebuild-<bucket-name>-service-role* by accessing IAM Console Panel
+1. Click on **Roles**
+2. Click on **codebuild-<bucket-name>-service-role**
+3. Click on **Attach Policies**
+4. Search for and select **AmazonS3FullAccess**, then click on **Attach Policy**
+5. Go back to CodeBuild Console Panel, and **Retry Build** to start rebuilding the project
