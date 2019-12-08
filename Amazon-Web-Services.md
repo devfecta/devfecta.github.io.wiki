@@ -18,7 +18,7 @@ GRANT ALL PRIVILEGES ON * . * TO '<newuser>'@'localhost';
 FLUSH PRIVILEGES;
 ```
 ## Lambda
-Create functions that are called my the API Gateway endpoints.
+Create functions that are called by the API Gateway endpoints.
 ## API Gateway/Endpoint
 Create/Build an API, preferably HTTP API
 1. Select an Integration Type
