@@ -39,6 +39,7 @@ Deploy Static Website to Amazon S3 from Github Repository
 4. Leave the other settings set to their defaults, then click on the Create Bucket button
 #### Bucket Policy Examples
 ```
+// Used with CloudFront
 {
     "Version": "2008-10-17",
     "Id": "PolicyForCloudFrontPrivateContent",
