@@ -29,3 +29,23 @@ Create/Build an API, preferably HTTP API
 5. Give the endpoint a path name
 6. Select the Lambda method to use for the Integration Target
 7. Create a Stage Name ($default, $development, $testing, etc)
+
+## Amazon S3
+Deploy Static Website to Amazon S3 from Github Repository
+### Create a Bucket
+1. Click on Create Bucket
+2. Enter a Bucket Name 
+3. Select a Region
+4. Leave the other settings set to their defaults, then click on the Create Bucket button
+### Setup AWS CloudFront
+1. Click on Create Distribution
+2. Under the Web section click on Get Started
+3. Enter information for the following:
+  - Select an Origin Domain Name *(<bucket-name>.s3.amazonaws.com)*
+  - Select **Yes** for Restrict Bucket Access
+  - Select **Create a New Identity** for Origin Access Identity 
+  - For a Comment enter some <bucket-name>-cloudfront
+  - Select **Yes, Update Bucket Policy** for Grant Read Permissions on Bucket
+  - Enter **index.html** for the Default Root Object
+4. Click Create Distribution, and wait about 15 minutes for CloudFront to generate the distribution
+*When the process is complete you will have a CloudFront Domain Name like, http://abc123xyz.cloudfrount.net that points to the bucket.*
