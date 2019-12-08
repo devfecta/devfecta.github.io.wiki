@@ -37,6 +37,38 @@ Deploy Static Website to Amazon S3 from Github Repository
 2. Enter a Bucket Name 
 3. Select a Region
 4. Leave the other settings set to their defaults, then click on the Create Bucket button
+#### Bucket Policy Examples
+```
+{
+    "Version": "2008-10-17",
+    "Id": "PolicyForCloudFrontPrivateContent",
+    "Statement": [
+        {
+            "Sid": "1",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::cloudfront:user/CloudFront Origin Access Identity <origin-id>"
+            },
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::<bucket-name>/*"
+        }
+    ]
+}
+// Use this for custom domain names
+{
+    "Version": "2008-10-17",
+    "Id": "PolicyForPublicContent",
+    "Statement": [
+        {
+            "Sid": "1",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::<bucket-name>/*"
+        }
+    ]
+}
+```
 ### Setup AWS CloudFront
 1. Click on Create Distribution
 2. Under the Web section click on Get Started
