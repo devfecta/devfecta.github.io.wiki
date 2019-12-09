@@ -53,10 +53,9 @@ Make sure to start in the master branch.
 git branch
 * master
   <development-branch>
-
 git checkout <development-branch> docs/
-
 git commit -m "Merged files from the <development-branch> into the master branch"
+git push
 ```
 *Remove unnecessary files, in needed.*
 # BitBucket Settings
