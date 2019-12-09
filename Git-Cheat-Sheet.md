@@ -47,7 +47,18 @@ git commit -m "<message>"
 git push -u origin <new branch name> <-- Sends files to the new branch.
 
 ```
+### Move Specific Files From a Development Branch to Master
+Make sure to start in the master branch.
+```
+git branch
+* master
+  <development-branch>
 
+git checkout <development-branch> docs/
+
+git commit -m "Merged files from the <development-branch> into the master branch"
+```
+*Remove unnecessary files, in needed.*
 # BitBucket Settings
 Remove the window prompt.
 ```
