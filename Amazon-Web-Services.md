@@ -19,8 +19,28 @@ FLUSH PRIVILEGES;
 ```
 ## Lambda
 Create functions that are called by the API Gateway endpoints.
+1. Click on Create Function
+2. Choose Author from Scratch
+3. Enter a Function Name and select a Runtime
+4. Under Function Code, returned data will be produced in the exports.handler method
+  - *The Handler name is comprised of <js-filename>.handler*
+  - For an API modify the exports.handler method:
+```
+exports.handler = (event, context, callback) => {
+
+    // CODE PERFORMED FOR THE RESPONSE GOES HERE
+
+    const response = {
+        statusCode: 200,
+        body: JSON.stringify( <response-JSON> ),
+    };
+    callback(null, response);
+    // return response;
+};
+```
+
 ## API Gateway/Endpoint
-Create/Build an API, preferably HTTP API
+### Create/Build an API, preferably HTTP API
 1. Select an Integration Type
    - Lambda
 2. Select the name of the Lambda method
@@ -29,7 +49,11 @@ Create/Build an API, preferably HTTP API
 5. Give the endpoint a path name
 6. Select the Lambda method to use for the Integration Target
 7. Create a Stage Name ($default, $development, $testing, etc)
-
+### Create/Build an API with REST API
+1. Click on **Create API**
+2. Click on **Build** for a REST API
+3. Enter an **API Name** and click on **Create API**
+4. 
 ## Amazon S3
 Deploy Static Website to Amazon S3 from Github Repository
 ### Create a Bucket
