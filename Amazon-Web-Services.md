@@ -67,6 +67,9 @@ exports.handler = (event, context, callback) => {
 2. Select a resource
 3. Click on **Create Method** under the Actions dropdown menu
 4. Select a method type a.k.a request method (GET, POST, PUT, DELETE, etc)
+##### Lambda Resource
+1. Select **Lambda Function** for an Integration Type
+2. Enter and Select the **Lambda Function** you would like to use, and click on **Save**
 
 ## Amazon S3
 Deploy Static Website to Amazon S3 from Github Repository
