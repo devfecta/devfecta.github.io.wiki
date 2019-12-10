@@ -7,7 +7,7 @@ ssh -i "<filename>.pem" ubuntu@<Public DNS (IPv4) or public IP>
 ```
 scp -ri <filename>.pem ./<directory> ubuntu@<Public DNS (IPv4) or public IP>:~/Uploads
 ```
-### Access AWS MySQL
+### Access Instance MySQL
 ```
 sudo mysql
 ```
@@ -53,7 +53,21 @@ exports.handler = (event, context, callback) => {
 1. Click on **Create API**
 2. Click on **Build** for a REST API
 3. Enter an **API Name** and click on **Create API**
-4. 
+#### Create an API Resource
+1. Click on an API Gateway
+2. Click on **Create Resource** under the Actions dropdown menu
+  - A resource is part of the endpoint URL *https://123$abc.execute-api.us-east-2.amazonaws.com/<stage-name>/<resource-name>*
+  - Example: *https://123$abc.execute-api.us-east-2.amazonaws.com/development/tasks*
+3. Enter a **Resource Name**
+4. Modify **Resource Path**, if needed
+  - To pass a parameter in the URL modify the resource path to include {}, for example {<resource-name>}
+5. Check the box for **Enable API Gateway CORS**
+#### Create an API Method for the Resource
+1. Click on an API Gateway
+2. Select a resource
+3. Click on **Create Method** under the Actions dropdown menu
+4. Select a method type a.k.a request method (GET, POST, PUT, DELETE, etc)
+
 ## Amazon S3
 Deploy Static Website to Amazon S3 from Github Repository
 ### Create a Bucket
