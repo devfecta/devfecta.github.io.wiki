@@ -88,11 +88,19 @@ sudo ufw allow 8080/tcp
 ```
 sudo nano /opt/tomcat/conf/tomcat-users.xml
 ```
-Copy these roles and user nodes into the file:
+Copy these roles and user nodes into the file and enter a password:
 ```
 <tomcat-users>
   <role rolename="admin-gui"/>
   <role rolename="manager-gui"/>
-  <user username="admin" password="Your_Password" roles="admin-gui, manager-gui"/>
+  <user username="admin" password="<password>" roles="admin-gui, manager-gui"/>
 </tomcat-users>
+```
+## Install MySQL and Create a New User with Password
+```
+sudo apt install mysql-server
+sudo mysql
+CREATE USER '<newuser>'@'localhost' IDENTIFIED BY '<password>';
+GRANT ALL PRIVILEGES ON * . * TO '<newuser>'@'localhost';
+FLUSH PRIVILEGES;
 ```
