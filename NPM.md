@@ -31,6 +31,7 @@ sudo n stable
 ```
 Once updated close the terminal window to see the change.
 ### Install Express and Express Generator
+Create a skeleton application that can be ran with *npm start*
 ```
 npm install express --view=pug --save
 
