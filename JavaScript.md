@@ -35,6 +35,11 @@ anArray.map(<functionName>(<arrayItemValue>, <arrayIndex>, <arrayIterated>) {
 })
 ```
 ### .filter()
+The filter() method returns an array filled with all array elements that pass a test provided in a function.
+```
+anArray.map(function(item, index, array) {}, <The value for 'this'>)
+
+```
 ### .reduce
 
 
