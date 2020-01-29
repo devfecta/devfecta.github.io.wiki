@@ -32,6 +32,15 @@ git commit -am "<message>" <-- commits with add function and removes deleted loc
 git push <-- Push everything
 git push <branch> <-- Pushes a specific branch
 ```
+# Git Credentials
+### Save to Local Disk
+```
+git config credential.helper store
+```
+### Set Timeout
+```
+git config --global credential.helper "cache --timeout 3600" <-- 3600 = 1 hour
+```
 # Branching Commands
 ## Branching A Repository
 After the repository is cloned:
