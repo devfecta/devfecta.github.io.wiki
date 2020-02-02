@@ -4,3 +4,9 @@ CREATE USER '<newuser>'@'localhost' IDENTIFIED BY '<password>';
 GRANT ALL PRIVILEGES ON * . * TO '<newuser>'@'localhost';
 FLUSH PRIVILEGES;
 ```
+
+## SELECT
+Compare 1 value to a combination of 2 columns.
+```
+SELECT * FROM table WHERE (SELECT CONCAT(column1, ' ', column2)) LIKE "%value%";
+```
