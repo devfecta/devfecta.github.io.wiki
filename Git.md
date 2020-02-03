@@ -45,6 +45,16 @@ git commit -m "<message>"
 git push -u origin <new branch name> <-- Sends files to the new branch.
 
 ```
+## Create a Sub-Branch of a Branch
+```
+git checkout -b <new branch name> <current branch> <-- Creates a sub-branch of the currently checked out branch.
+```
+## Removing a Branch
+```
+git branch -d <branch name> <-- Removes local branch.
+
+git push origin --delete <branch name> <-- Removes remote branch.
+```
 
 # Configuration Settings
 Remove the window prompt.
