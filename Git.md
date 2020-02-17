@@ -63,6 +63,12 @@ git commit -m "Merged files from the <development-branch> into the master branch
 git push
 ```
 *Remove unnecessary files, in needed.*
+## Merging Branches
+First checkout the branch you want to merge into, then run the merge option on the branch you want to merge from.
+```
+git checkout <master branch>
+git merge <dev branch>
+```
 # BitBucket Settings
 Remove the window prompt.
 ```
