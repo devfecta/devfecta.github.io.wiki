@@ -66,8 +66,8 @@ git push
 ## Merging Branches
 First checkout the branch you want to merge into, then run the merge option on the branch you want to merge from.
 ```
-git checkout <master branch>
-git merge <dev branch>
+git checkout <master-branch>
+git merge <development-branch>
 ```
 # BitBucket Settings
 Remove the window prompt.
