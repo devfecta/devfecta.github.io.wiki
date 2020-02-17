@@ -5,7 +5,7 @@ In the home directory ~/ enter:
 ```
 ssh-keygen
 ```
-Hit enter for the default id_rsa file in the .ssh directory, and it will be stored here: /home/< username >/.ssh/id_rsa.pub
+Hit enter for the default id_rsa file in the .ssh directory, and it will be stored here: /home/<username>/.ssh/id_rsa.pub
 
 Add the key to the ssh-agent so you don't have to type the password each time you use the key:
 ```
