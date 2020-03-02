@@ -41,6 +41,24 @@ git config credential.helper store
 ```
 git config --global credential.helper "cache --timeout 3600" <-- 3600 = 1 hour
 ```
+# Shared Repositories
+## Pulling Changes
+Visual Studio Code is used for comparing changes.
+### Only remote changes
+```
+git pull
+```
+### Remote and local changes
+```
+git pull
+git add .
+git commit -m "<message>"
+git pull
+// Comapare changes in VS Code
+git add .
+git commit -m "<message>"
+git push
+```
 # Branching Commands
 ## Branching A Repository
 After the repository is cloned:
