@@ -15,3 +15,8 @@ sudo chmod 400 ~/.ssh/<private key file>
 ```
 ssh -i ~/.ssh/<private key file> <user>@<IP Address or domain>
 ```
+
+## Upload Files to Azure
+```
+scp -ri <filename>.pem ./<directory> <VM username>@<Public DNS (IPv4) or public IP>:~/<directory>
+```
