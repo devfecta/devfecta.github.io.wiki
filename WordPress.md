@@ -33,10 +33,9 @@ The WordPress directory should be set to: *drwxrwxr-x <username> www-data <WordP
 
 ## Pretty URLs Configuration
 ```
+sudo nano /etc/apache2/apache2.conf  // To change "Directory /var/www/" AllowOverride to All
+
 sudo a2enmod rewrite
 
 sudo systemctl restart apache2
-
-sudo nano /etc/apache2/apache2.conf  // To change "Directory /var/www/" AllowOverride to All
-
 ```
