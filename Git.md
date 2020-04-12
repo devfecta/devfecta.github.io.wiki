@@ -86,6 +86,13 @@ First checkout the branch you want to merge into, then run the merge option on t
 git checkout <master-branch>
 git merge <development-branch>
 ```
+First checkout the branch you want to merge into, then run the checkout option on the branch you want to merge from and add the location of the file in relation to project root.
+```
+git checkout <merge-to-branch>
+git checkout <merge-from-branch> <file-location>/<filename>.ext
+
+```
+
 # BitBucket Settings
 Remove the window prompt.
 ```
