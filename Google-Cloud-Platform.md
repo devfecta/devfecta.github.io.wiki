@@ -1,0 +1,20 @@
+## Deploy to Compute Engine Instance with Cloud SDK
+```
+gcloud components update OR sudo apt update
+```
+### Initialize the Project Locally
+```
+gcloud init
+```
+### Connect to Instance
+```
+gcloud compute ssh --project <project-id> --zone <zone> <instance-name>
+```
+### Copy Files to Instance
+```
+gcloud compute scp --recurse <local-file-path> <instance-name>:~
+```
+### Copy Files from Instance
+```
+gcloud compute scp --recurse <instance-name>:<remote-directory> <local-directory>
+```
