@@ -1,5 +1,13 @@
-# Error Reporting
-## Display and Hide Errors
+## PDO
+### Install MySQL PDO
+```
+sudo apt install php<version-number>-gd php<version-number>-mysql
+sudo phpenmod pdo_mysql
+sudo service apache2 restart
+
+```
+## Error Reporting
+### Display and Hide Errors
 ```
 locate php.ini
 
