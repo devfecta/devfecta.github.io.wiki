@@ -24,6 +24,7 @@ gcloud compute scp --recurse "<instance-name>":<remote-directory> <local-directo
 1. Locate the config file.
     - MySQL 8.x = /etc/mysql/mysql.conf.d/mysqld.cnf
 2. Comment out "bind-address = 127.0.0.1" using #.
+3. Restart MySQL
 ### Create a User for Remote Access
 ```
 CREATE USER '<newuser>'@'%' IDENTIFIED BY '<password>';
