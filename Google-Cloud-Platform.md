@@ -19,3 +19,14 @@ gcloud compute scp --recurse "<local-file-path>" "<instance-name>":~
 ```
 gcloud compute scp --recurse "<instance-name>":<remote-directory> <local-directory>
 ```
+## Connecting to MySQL with Remote Access
+### Create a User for Remote Access
+```
+CREATE USER '<newuser>'@'%' IDENTIFIED BY '<password>';
+GRANT ALL PRIVILEGES ON * . * TO '<newuser>'@'%';
+FLUSH PRIVILEGES;
+```
+### Connection Command
+```
+mysql -u <username> -h <instance-name> -p
+```
