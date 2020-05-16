@@ -1,5 +1,5 @@
 ## PDO
-### Install MySQL PDO
+### Install MySQL PDO Extension
 ```
 sudo apt install php<version-number>-gd php<version-number>-mysql
 sudo phpenmod pdo_mysql
