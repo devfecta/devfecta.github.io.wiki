@@ -12,6 +12,6 @@ SELECT * FROM table WHERE (SELECT CONCAT(column1, ' ', column2)) LIKE "%value%";
 ```
 Get records in *completeTable* that are not in *incompleteTable*.
 ```
-SELECT c.* FROM completeTable c WHERE NOT EXISTS (SELECT i.id FROM incompleteTable i WHERE
-i.id=c.userId);
+SELECT ct.* FROM completeTable ct WHERE NOT EXISTS (SELECT it.incompleteId FROM incompleteTable it WHERE
+it.incompleteId=ct.completeId);
 ```
