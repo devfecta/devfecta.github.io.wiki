@@ -31,6 +31,15 @@ DocumentRoot /var/www/<site-directory>
         DirectoryIndex index.php
 </Directory>
 ```
+Disable the old configuration and then enable the new configuration.
+```
+sudo a2dissite 000-default.conf
+sudo a2ensite <site-name>.conf
+```
+Restart Apache2 after changes have been made.
+```
+sudo systemctl reload apache2
+```
 ## Permissions
 Change WordPress directory ownership to *www-data* to make any updates and/or installations:
 ```
