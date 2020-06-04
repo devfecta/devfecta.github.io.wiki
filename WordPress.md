@@ -14,6 +14,23 @@ Create a child theme to prevent the overwrite custom changes to the parent theme
     - LoginBackground.png (2880 x 1923 pixels)
 
 # Configuration
+## Apache2 Configuration
+Copy the available sites configuration file and edit it.
+```
+sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/<site-name>.conf
+sudo nano /etc/apache2/sites-available/<site-name>.conf
+```
+At a minimum add this to the new *<site-name>.conf* file in the VirtualHost block.
+```
+ServerName localhost
+ServerAdmin webmaster@localhost
+DocumentRoot /var/www/<site-directory>
+
+<Directory /var/www/<site-directory> >
+        AllowOverride All
+        DirectoryIndex index.php
+</Directory>
+```
 ## Permissions
 Change WordPress directory ownership to *www-data* to make any updates and/or installations:
 ```
