@@ -1,3 +1,31 @@
+## Apache2 Configuration
+Copy the available sites configuration file and edit it.
+```
+sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/<site-name>.conf
+
+sudo nano /etc/apache2/sites-available/<site-name>.conf
+```
+At a minimum add this to the new *<site-name>.conf* file in the VirtualHost block.
+```
+ServerName localhost
+ServerAdmin webmaster@localhost
+DocumentRoot /var/www/<site-directory>
+
+<Directory /var/www/<site-directory> >
+        AllowOverride All
+        DirectoryIndex index.php
+</Directory>
+```
+Disable the old configuration and then enable the new configuration.
+```
+sudo a2dissite 000-default.conf
+
+sudo a2ensite <site-name>.conf
+```
+Restart Apache2 after changes have been made.
+```
+sudo systemctl reload apache2
+```
 ## Configure SSL on Local Machine
 Generate a self signed certificate. *NOTE: The common name should be localhost*
 ```
