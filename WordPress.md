@@ -19,11 +19,14 @@ Change WordPress directory ownership to *www-data* to make any updates and/or in
 ```
 sudo chown -R www-data:www-data <WordPress Directory>
 ```
+Change the permissions on the directories and files to be able to run WordPress Core, theme, and plugin updates.
+```
+sudo find /var/www/wordpress/ -type d -exec chmod 750 {} \;
+sudo find /var/www/wordpress/ -type f -exec chmod 640 {} \;
+```
 Change WordPress directory ownership back to the user account after updates/installations:
 ```
 sudo chown -R <username>:www-data <WordPress Directory>
-
-sudo chmod -R g+w <WordPress Directory>
 ```
 Change WordPress Uploads directory ownership to *www-data* to allow uploading images to Media:
 ```
