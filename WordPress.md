@@ -18,6 +18,7 @@ Create a child theme to prevent the overwrite custom changes to the parent theme
 Copy the available sites configuration file and edit it.
 ```
 sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/<site-name>.conf
+
 sudo nano /etc/apache2/sites-available/<site-name>.conf
 ```
 At a minimum add this to the new *<site-name>.conf* file in the VirtualHost block.
@@ -34,6 +35,7 @@ DocumentRoot /var/www/<site-directory>
 Disable the old configuration and then enable the new configuration.
 ```
 sudo a2dissite 000-default.conf
+
 sudo a2ensite <site-name>.conf
 ```
 Restart Apache2 after changes have been made.
@@ -48,17 +50,24 @@ sudo chown -R www-data:www-data <WordPress Directory>
 Change the permissions on the directories and files to be able to run WordPress Core, theme, and plugin updates.
 ```
 sudo find /var/www/wordpress/ -type d -exec chmod 750 {} \;
+
 sudo find /var/www/wordpress/ -type f -exec chmod 640 {} \;
 ```
 Change WordPress directory ownership back to the user account after updates/installations:
 ```
-sudo chown -R <username>:www-data <WordPress Directory>
+sudo chown -R www-data:www-data <WordPress Directory>
 ```
-Change WordPress Uploads directory ownership to *www-data* to allow uploading images to Media:
+Change WordPress Uploads directory ownership to the user account to allow uploading images to Media:
 ```
 sudo chown -R <username>:www-data <WordPress Directory>/wp-content/uploads
 ```
-The WordPress directory should be set to: *drwxrwxr-x <username> www-data <WordPress Directory>*.
+To make file changes directly on the server change the owner permissions to the user account.
+```
+sudo chown -R <username>:www-data <WordPress Directory>
+```
+NOTE: If on the production server make sure to change the ownership back to *www-data*
+
+The WordPress directory should be set to: *drwxr-x--- www-data www-data <WordPress Directory>*.
 
 ## Pretty URLs Configuration
 ```
