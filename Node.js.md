@@ -32,11 +32,11 @@ sudo add-apt-repository universe
 sudo apt -y update
 sudo apt install certbot
 ```
-#### Basic Certbot
+#### Basic Certbot (Option 1)
 ```
 sudo certbot certonly --standalone
 ```
-#### Webroot for Auto Renewals
+#### Webroot for Auto Renewals (Option 2)
 ```
 certbot certonly --webroot -w /var/www/example/ -d www.example.com -d example.com
 ```
