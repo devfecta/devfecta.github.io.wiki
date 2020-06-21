@@ -23,3 +23,24 @@ npm install
 ```
 node <filename>.js
 ```
+## Install SSL Certificate
+### Generating Certificate
+```
+sudo apt -y update
+sudo apt install software-properties-common
+sudo add-apt-repository universe
+sudo apt -y update
+sudo apt install certbot
+```
+#### Basic Certbot
+```
+sudo certbot certonly --standalone
+```
+#### Webroot for Auto Renewals
+```
+certbot certonly --webroot -w /var/www/example/ -d www.example.com -d example.com
+```
+#### Test Installation
+```
+sudo certbot renew --dry-run
+```
