@@ -15,3 +15,9 @@ Get records in *completeTable* that are not in *incompleteTable*.
 SELECT ct.* FROM completeTable ct WHERE NOT EXISTS (SELECT it.incompleteId FROM incompleteTable it WHERE
 it.incompleteId=ct.completeId);
 ```
+
+## Export Data
+### Export Data with SELECT Command
+```
+mysql -u root -p <database> -e "SELECT <column> FROM <table>" > ~/<file>.txt
+```
