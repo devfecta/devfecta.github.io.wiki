@@ -19,5 +19,10 @@ it.incompleteId=ct.completeId);
 ## Export Data
 ### Export Data with SELECT Command
 ```
-mysql -u root -p <database> -e "SELECT <column> FROM <table>" > ~/<file>.txt
+mysql -u <username> -p <database> -e "SELECT <column> FROM <table>" > ~/<file>.txt
+```
+## Import Data
+### Import Data using SQL File
+```
+mysql -u <username> -p <database> < <file>.sql
 ```
