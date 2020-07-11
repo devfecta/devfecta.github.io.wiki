@@ -1,3 +1,8 @@
+## Install PHP (Ubuntu)
+```
+sudo apt install php libapache2-mod-php php-curl php-gd php-mbstring php-xml php-xmlrpc
+sudo systemctl restart apache2
+```
 ## PDO
 ### Install MySQL PDO Extension
 ```
