@@ -1,3 +1,14 @@
+# Compute Engine
+## VM Instance Setup
+```
+sudo fallocate -l 4G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+sudo nano /etc/fstab
+  // Append to the fstab file
+  // /swapfile swap swap defaults 0 0
+```
 ## Deploy to Compute Engine Instance with Cloud SDK
 ```
 gcloud components update OR sudo apt update
