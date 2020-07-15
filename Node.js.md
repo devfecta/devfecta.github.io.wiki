@@ -8,6 +8,13 @@ sudo npm install -g n
 sudo n stable
 ```
 Once updated close the terminal window to see the change.
+### Update NodeJS Dependencies
+```
+npm outdated // Lists outdated packages
+
+sudo npm install -g
+```
+Once updated close the terminal window to see the change.
 ### Install Express and Express Generator
 Create a skeleton application that can be ran with *npm start*.
 ```
