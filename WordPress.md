@@ -15,9 +15,9 @@ Create a child theme to prevent the overwrite custom changes to the parent theme
 
 # Configuration
 ## Maintenance Mode
-Create a maintenance.php file and put it in the wp-content directory. This file is the custom page that displays to visitors.
+Create a *maintenance.php* file and put it in the wp-content directory. This file is the custom page that displays to visitors.
 
-Create a .maintenance file and put it in the site's root directory. This file will invoke the maintenance.php file and display it. For this file to work you need to add the following to the file.
+Create a *.maintenance* file and put it in the site's root directory. This file will invoke the maintenance.php file and display it. For this file to work you need to add the following to the file.
 ```
 <?php $upgrading = time(); ?>
 ```
