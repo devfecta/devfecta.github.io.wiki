@@ -52,6 +52,13 @@ The WordPress directory should be set to: *drwxr-x--- www-data www-data <WordPre
 ```
 sudo nano /etc/apache2/apache2.conf  // To change "Directory /var/www/" AllowOverride to All
 
+EXAMPLE
+<Directory /var/www/>
+    Options Indexes FollowSymLinks
+    AllowOverride All
+    Require all granted
+</Directory> 
+
 sudo a2enmod rewrite
 
 sudo systemctl restart apache2
