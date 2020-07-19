@@ -23,6 +23,10 @@ sudo docker rmi <image name>
 Downloads the image, if it does not exist locally.
 ```
 sudo docker run <image>
+// Run container in the background/detached mode
+sudo docker run -d <image>
+// Bring container back to the foreground
+sudo docker attach <container name or ID>
 ```
 ### Run an Image Command
 ```
