@@ -28,6 +28,7 @@ sudo docker run -d <image>
 // Bring container back to the foreground
 sudo docker attach <container name or ID>
 ```
+Add -it to the command for an interactive terminal.
 ### Run an Image Command
 ```
 sudo docker exec <container name> <command>
