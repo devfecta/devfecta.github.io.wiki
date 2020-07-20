@@ -49,3 +49,17 @@ sudo docker ps -a
 NAME = Container Name
 sudo docker rm <container name>
 ```
+### Inspect Container Properties
+```
+sudo docker inspect <container name>
+```
+## Port Mapping
+```
+sudo docker run -p 80:<default port> <container name>
+```
+## Volume Mapping
+Used to persist data.
+```
+sudo docker run -v <map to external location>:<map from internal location> <container name>
+```
+Example: sudo docker run -v /opt/datadir:/var/lib/mysql mysql
