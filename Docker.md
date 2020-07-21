@@ -68,3 +68,12 @@ Used to persist data.
 sudo docker run -v <map to external location>:<map from internal location> <container name>
 ```
 Example: sudo docker run -v /opt/datadir:/var/lib/mysql mysql
+## Container Environments Variables
+### Set Variable
+```
+sudo docker run -e <variable name>=<value> <image name>
+### View Variables
+The variables will be in the JSON under Config -> Env
+```
+sudo docker inspect <container name>
+```
