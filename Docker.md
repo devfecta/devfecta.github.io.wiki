@@ -6,9 +6,27 @@ curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh get-docker.sh
 ```
 ## Docker Images
+### Create Image
+Create a Dockerfile
+```
+FROM Ubuntu
+RUN apt -y update
+RUN apt install php libapache2-mod-php php-mysql php-gd php-common php-opcache php-mcrypt php-cli php-curl
+RUN apt install mysql-server
+COPY <local location of files> <docker location for files>
+ENTRYPOINT <app name>=/opt/source-code/<file name to run> <name of command to run> run
+```
+Build Dockerfile
+```
+sudo docker build <docker file> -t <image tag name>
+```
+Push Image to Public Repository
+```
+sudo docker push <account name>/<image tag name>
+```
 ### Download Images
 ```
-sudo docker pull <image name>
+sudo docker pull <image tag name>
 ```
 ### View Images
 ```
