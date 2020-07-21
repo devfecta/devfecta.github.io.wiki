@@ -19,6 +19,15 @@ Make sure all containers are stopped.
 ```
 sudo docker rmi <image name>
 ```
+## Docker Containers
+### Inspect Container Properties
+```
+sudo docker inspect <container name>
+```
+### View Container Logs
+```
+sudo docker logs <container name or ID>
+```
 ## Running Images
 Downloads the image, if it does not exist locally.
 ```
@@ -48,10 +57,6 @@ sudo docker ps -a
 ```
 NAME = Container Name
 sudo docker rm <container name>
-```
-### Inspect Container Properties
-```
-sudo docker inspect <container name>
 ```
 ## Port Mapping
 ```
