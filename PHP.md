@@ -1,18 +1,41 @@
-## Install PHP (Ubuntu)
+# Install PHP (Ubuntu)
 ```
 sudo apt install php libapache2-mod-php php-curl php-gd php-mbstring php-xml php-xmlrpc php-mysql
 sudo systemctl restart apache2
 ```
-## PDO
-### Install MySQL PDO Extension
+# PDO
+## Install MySQL PDO Extension
 ```
 sudo apt install php<version-number>-gd php<version-number>-mysql
 sudo phpenmod pdo_mysql
 sudo service apache2 restart
-
 ```
-## Error Reporting
-### Display and Hide Errors
+## Database Connection
+```
+$db = new PDO("mysql:host=<localhost or URL>;dbname=<databaseName>", "<username>", "<password>");
+$query->fetchAll(PDO::FETCH_ASSOC) <- Assoicative Arrays 
+$query->fetchAll(PDO::FETCH_OBJ) <- Objects 
+$query->fetchAll(PDO::FETCH_CLASS, '<class name>') <- Classs
+```
+#### SQL Statement Example
+```
+$db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+try
+{
+    $query = $db->prepare($sql);
+    $query->bindParam(':name', $name);
+    $query->execute();
+
+    $query->fetch(PDO::FETCH_ASSOC);
+}
+catch (Exception $ex)
+{
+    echo "{$ex->getMessage()}<br/>";
+}
+```
+# Error Reporting
+## Display and Hide Errors
 ```
 locate php.ini
 
@@ -25,7 +48,8 @@ Set error_reporting to:
 
 Set display_errors to: 
 *display_errors = On*
-
+```
 Restart Apache for changes to take effect.
 ```
 sudo service apache2 restart
+```
