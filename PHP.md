@@ -102,6 +102,7 @@ locate php.ini
 sudo nano /etc/php/<version number>/apache2/php.ini
 ```
 Set error_reporting to: 
+```
 *error_reporting = E_ALL ^ E_NOTICE ^ E_WARNING*
 
 Set display_errors to: 
