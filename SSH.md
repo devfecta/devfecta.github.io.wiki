@@ -1,3 +1,11 @@
+# Standard SSH
+## Generating a Key Pair
+```
+ssh-keygen -t ecdsa -b <256, 384, or 521>
+
+ssh-keygen -f ~/<filename> -t ecdsa -b <256, 384, or 521>
+```
+
 # AWS
 ## SSH to AWS
 ```
