@@ -10,6 +10,12 @@ tsc <filename>.ts
 ```
 node <filename>.js
 ```
+## ESLint TypeScript Dependencies
+```
+npm i @typescript-eslint/eslint-plugin --save-dev
+npm install @typescript-eslint/parser --save-dev
+npm install tsutils --save-dev
+```
 ### Discriminated Unions
 ```
 interface Circle {
