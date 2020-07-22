@@ -7,7 +7,7 @@ sudo sh get-docker.sh
 ```
 ## Docker Images
 ### Create Image
-Create a Dockerfile
+#### Create a Dockerfile
 ```
 FROM Ubuntu
 RUN apt -y update
@@ -16,11 +16,29 @@ RUN apt install mysql-server
 COPY <local location of files> <docker location for files>
 ENTRYPOINT <app name>=/opt/source-code/<file name to run> <name of command to run> run
 ```
-Build Dockerfile
+#### Dockerfile CMD
+```
+CMD <command> <command parameter>
+```
+#### Dockerfile ENTRYPOINT
+Parameter can be set when the Docker is ran. Example: sudo docker run <image name> <command parameter>
+```
+ENTRYPOINT ["<command>"]
+```
+#### Dockerfile Default ENTRYPOINT with Parameter
+```
+ENTRYPOINT ["<command>"]
+CMD ["<command parameter>"]
+```
+#### Override Dockerfile Default ENTRYPOINT with Parameter
+```
+sudo docker run --entrypoint <command> <image name> <command parameter>
+```
+#### Build Dockerfile
 ```
 sudo docker build <docker file> -t <image tag name>
 ```
-Push Image to Public Repository
+#### Push Image to Public Repository
 ```
 sudo docker push <account name>/<image tag name>
 ```
@@ -95,3 +113,4 @@ The variables will be in the JSON under Config -> Env
 ```
 sudo docker inspect <container name>
 ```
+## Image Commands
