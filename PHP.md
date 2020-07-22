@@ -94,7 +94,7 @@ PDO::ATTR_DEFAULT_FETCH_MODE: Set default fetch mode. Description of modes is av
 
 # Error Reporting
 ## Display and Hide Errors
-locate php.ini
+Locate php.ini
 ```
 /etc/php/<version number>/apache2/php.ini
 
