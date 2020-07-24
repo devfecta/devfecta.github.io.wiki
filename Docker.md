@@ -95,6 +95,15 @@ NAME = Container Name
 sudo docker rm <container name>
 ```
 # Networking
+### List Networks
+```
+sudo docker network ls
+```
+### View Network Settings
+The variables will be in the JSON under NetworkSettings -> Networks
+```
+sudo docker inspect <image name>
+```
 ## Default Networks
 To access the default networks.
 ```
@@ -127,4 +136,43 @@ The variables will be in the JSON under Config -> Env
 ```
 sudo docker inspect <container name>
 ```
+## Embedded DNS
+Connecting one container to the another.
+```
+mysql.connect(<container name>) // MySQL connection
+```
 # Image Commands
+
+# Storage
+## File System
+By default files are stored under */var/lib/docker*
+```
+/var/lib/docker
+-> /aufs
+-> /containers // stores docker containers
+-> /image // stores docker images
+-> /volumes // stores volumes created by the docker containers
+```
+## Persistent Volumes
+Create a place to store persistent data.
+### Create Volume in the Volumes Directory
+```
+sudo docker volume create data_volume
+```
+### Volume Mount
+Mounts a volume in the *volumes* directory on the image.
+```
+sudo docker run -v data_volume:/var/lib/mysql mysql
+```
+### Bind Mount
+Automatically mounts a volume in the specified location on the image.
+```
+sudo docker run -v /data/mysql:/var/lib/mysql mysql
+```
+### --mount Option (Recommended)
+*source* is the location on the host and *target* is the location on the container.
+```
+sudo docker run --mount type=bind,source=/data/mysql,target=/var/lib/mysql mysql
+```
+## Storage Drivers
+AUFS (Ubuntu default), ZFS, BTRFS, Device Mapper, Overlay, and Overlay2
