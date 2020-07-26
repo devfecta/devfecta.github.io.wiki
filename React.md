@@ -22,7 +22,12 @@ This will run 'react-scripts build' and copy minimized files from the 'src' fold
 ```
 npm run build
 ```
-
+## Running a Built App
+Install the *serve* utility to create server for the app in the build directory.
+```
+sudo npm install -g serve
+serve -s <build directory location>
+```
 # Test Project
 This will run 'react-scripts test' to test the scripts. 
 ```
