@@ -119,8 +119,9 @@ sudo docker network create --driver <driver name> --subnet 182.18.0.0/16 custom-
 ```
 ## Port Mapping
 ```
-sudo docker run -p 80:<default port> <container name>
+sudo docker run -p <host port>:<external port> <container name>
 ```
+External port refers to the port in which the browser or application will access the containers host. *Example: Port 80*
 ## Volume Mapping
 Used to persist data.
 ```
@@ -176,3 +177,45 @@ sudo docker run --mount type=bind,source=/data/mysql,target=/var/lib/mysql mysql
 ```
 ## Storage Drivers
 AUFS (Ubuntu default), ZFS, BTRFS, Device Mapper, Overlay, and Overlay2
+
+# Docker Compose
+Used to run multiple images in a stack with a YML file.
+```
+// docker-compose.yml
+version: <version number>
+services:
+    <key value>: // docker run -d --name=<key value> -p <host port>:<external port> --link <linked --name> <image name>
+        image: <DockerHub image name> OR build: <name of local image>
+        ports:
+            - <host port>:<external port>
+        links:
+            - <link name>
+        depends_on:
+            - <key value> // Makes user the dependent container is started before this container.
+        networks:
+            - <network name> // The network(s) the container resides in and has access to.
+
+    main-container:
+        ...
+    web: // docker run -d --name=web -p 5000:80 --link database web-app
+        image: web-app OR build: ./web-app
+        ports:
+            - 5000:80
+        links:
+            - database
+        depends_on:
+            - main-container
+        networks:
+            - front-end
+networks:
+    <network name>:
+    front-end:
+    back-end:
+```
+## Running a Docker Compose File
+```
+sudo docker-compose up
+```
+## Docker Compose Versioning
+```
+```
