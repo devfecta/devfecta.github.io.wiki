@@ -132,6 +132,7 @@ Example: sudo docker run -v /opt/datadir:/var/lib/mysql mysql
 ### Set Variable
 ```
 sudo docker run -e <variable name>=<value> <image name>
+```
 ### View Variables
 The variables will be in the JSON under Config -> Env
 ```
@@ -215,7 +216,4 @@ networks:
 ## Running a Docker Compose File
 ```
 sudo docker-compose up
-```
-## Docker Compose Versioning
-```
 ```
