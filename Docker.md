@@ -7,6 +7,11 @@ sudo sh get-docker.sh
 ```
 # Docker Images
 ## Create Image
+### Create an Image from a Container
+Stop a container and find the container name/ID with *docker ps -a*.
+```
+docker commit <current container name or ID> <new container name>:<tag name>
+```
 ### Create a Dockerfile
 ```
 FROM Ubuntu
