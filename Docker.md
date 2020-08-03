@@ -77,6 +77,8 @@ sudo docker run <image>
 sudo docker run -d <image>
 // Bring container back to the foreground
 sudo docker attach <container name or ID>
+// Run container then on exit remove the container process
+sudo docker run --rm <image>
 ```
 Add -it to the command for an interactive terminal.
 ## Run an Image Command
