@@ -72,17 +72,23 @@ sudo docker logs <container name or ID>
 # Running Images
 Downloads the image, if it does not exist locally.
 ```
-sudo docker run <image>
-// Run container in the background/detached mode
-sudo docker run -d <image>
-// Bring container back to the foreground
-sudo docker attach <container name or ID>
-// Run container then on exit remove the container process
-sudo docker run --rm <image>
+sudo docker run <image> <command>
 ```
 Add -it to the command for an interactive terminal.
+### Run Container in the Background/Detached Mode
+```
+sudo docker run -d <image>
+```
+### Bring Container to the Foreground
+```
+sudo docker attach <container name or ID>
+```
 ### Detach and Keep Container Running
 Enter this sequence to detach a container and leaving it running: *ctrl + p then ctrl + q*
+### Run Container then on Exit Remove the Container Process
+```
+sudo docker run --rm <image>
+```
 ## Run an Image Command
 ```
 sudo docker exec <container name> <command>
