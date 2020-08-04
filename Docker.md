@@ -81,6 +81,8 @@ sudo docker attach <container name or ID>
 sudo docker run --rm <image>
 ```
 Add -it to the command for an interactive terminal.
+### Detach and Keep Container Running
+Enter this sequence to detach a container and leaving it running: *ctrl + p then ctrl + q*
 ## Run an Image Command
 ```
 sudo docker exec <container name> <command>
@@ -223,4 +225,11 @@ networks:
 ## Running a Docker Compose File
 ```
 sudo docker-compose up
+```
+
+# Miscellaneous
+## Installing Utilities in an Ubuntu Container
+### Installing Nano
+```
+apt-get install vim nano
 ```
