@@ -94,6 +94,12 @@ Used to run a command in a detached container, and if the container is being ran
 ```
 sudo docker exec <container name> <command>
 ```
+## Resource Contraints
+```
+sudo docker run --memory="4g" <image name> <command> // b, k, m, or g. Minimum is 4M.
+
+sudo docker run --cpu-shares
+```
 # Stopping Container
 ```
 sudo docker stop <container name>
