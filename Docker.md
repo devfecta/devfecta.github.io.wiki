@@ -89,7 +89,8 @@ Enter this sequence to detach a container and leaving it running: *ctrl + p then
 ```
 sudo docker run --rm <image>
 ```
-## Run an Image Command
+### Run an Image Command
+Used to run a command in a detached container, and if the container is being ran in the foreground in another terminal window.
 ```
 sudo docker exec <container name> <command>
 ```
