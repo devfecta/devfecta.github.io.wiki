@@ -231,5 +231,5 @@ sudo docker-compose up
 ## Installing Utilities in an Ubuntu Container
 ### Installing Nano
 ```
-apt-get install vim nano
+apt install vim nano
 ```
