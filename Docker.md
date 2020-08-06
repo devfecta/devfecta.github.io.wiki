@@ -132,16 +132,24 @@ To access the default networks.
 sudo docker run <image name> --network=<driver name>
 
 sudo docker run <image name> // Bridge Network
-sudo docker run <image name> --network=none // None Network
+sudo docker run <image name> --network=none // No Network
 sudo docker run <image name> --network=host // Host Network
 ```
 ## User-Defined Networks
+### Create a Named Network
+```
+sudo docker network create <network name>
+```
+### Run a Container in a Network
+```
+docker run --rm -it --net <network name> --name <server name> <image name> <command>
+```
 ```
 sudo docker network create --driver <driver name> --subnet 182.18.0.0/16 custom-isolated-network
 ```
 ## Port Mapping
 ```
-sudo docker run -p <host port>:<external port> <container name>
+sudo docker run -p <container internal port>:<container external port> <container name>
 ```
 External port refers to the port in which the browser or application will access the containers host. *Example: Port 80*
 ## Volume Mapping
