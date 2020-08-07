@@ -149,13 +149,16 @@ sudo docker network create --driver <driver name> --subnet 182.18.0.0/16 custom-
 ```
 ## Port Mapping
 ```
-sudo docker run -p <container internal port>:<container external port> <container name>
+sudo docker run -p <host port>:<container external port> <container name>
 ```
 External port refers to the port in which the browser or application will access the containers host. *Example: Port 80*
 ## Volume Mapping
 Used to persist data.
 ```
-sudo docker run -v <map to external location>:<map from internal location> <container name>
+docker run -v <map to host location>:<map to container location> <container name>
+OR
+docker run -v <map to container location> <container name>
+docker run --volumes-from <container name>    // To use a volume on a currently running container
 ```
 Example: sudo docker run -v /opt/datadir:/var/lib/mysql mysql
 ## Container Environments Variables
