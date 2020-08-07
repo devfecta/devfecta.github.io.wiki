@@ -12,9 +12,9 @@ Stop a container and find the container name/ID with *docker ps -a*.
 ```
 docker commit <current container name or ID> <new container name>:<tag name>
 ```
-### Create a Dockerfile
+## Create a Dockerfile
 ```
-FROM Ubuntu
+FROM ubuntu
 RUN apt -y update
 RUN apt install php libapache2-mod-php php-mysql php-gd php-common php-opcache php-mcrypt php-cli php-curl
 RUN apt install mysql-server
@@ -39,9 +39,9 @@ CMD ["<command parameter>"]
 ```
 sudo docker run --entrypoint <command> <image name> <command parameter>
 ```
-### Build Dockerfile
+## Build Dockerfile
 ```
-sudo docker build <docker file> -t <image tag name>
+sudo docker build -t <image tag name> <location of files for the build>
 ```
 ### Push Image to Public Repository
 ```
