@@ -252,6 +252,16 @@ sudo docker-compose up
 ```
 
 # Miscellaneous
+## Archive Docker Images
+Used to backup images.
+### Saving Image(s)
+```
+docker save -o <archive-name>.tar.gz <image-name>:<tag> <image2-name>:<tag>
+```
+### Loading Archived Image(s)
+```
+docker load -i <archive-name>.tar.gz
+```
 ## Installing Utilities in an Ubuntu Container
 ### Installing Nano
 ```
