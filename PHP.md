@@ -8,6 +8,10 @@ sudo a2enmod php<new-version-number>
 sudo systemctl restart apache2
 ```
 # PHP Extensions
+#### List Installed Packages/Extensions
+```
+dpkg -l | grep php | tee packages.txt
+```
 ## Recommended
 ```
 -mysql
