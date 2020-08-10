@@ -98,7 +98,13 @@ First checkout the branch you want to merge into, then run the checkout option o
 git checkout <merge-to-branch>
 git checkout <merge-from-branch> <file>/<location>/<filename>.ext
 ```
-
+## Rename a Branch
+```
+git checkout <old-name>
+git branch -m <new-name>
+git push origin -u <new-name>
+git push origin --delete <old-name>
+```
 # BitBucket Settings
 Remove the window prompt.
 ```
