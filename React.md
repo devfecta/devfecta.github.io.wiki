@@ -3,7 +3,7 @@
 1. Install Node.js and NPM by going to nodejs.org to download the latest version.
 2. Open Node.js Command Prompt application that was installed.
 3. Run the command *npm install -g create-react-app*
-4. Run the command *npx create-react-app <name of project>*
+4. Run the command *npx create-react-app <name of project> --use-npm*
 
 This will create a folder for the project, and create files and folders for the project.
 
