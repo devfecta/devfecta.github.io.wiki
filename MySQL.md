@@ -15,6 +15,11 @@ Get records in *completeTable* that are not in *incompleteTable*.
 SELECT ct.* FROM completeTable ct WHERE NOT EXISTS (SELECT it.incompleteId FROM incompleteTable it WHERE
 it.incompleteId=ct.completeId);
 ```
+Select specific data from a JSON column.
+```
+SELECT column->>'$[*].id' FROM table;
+SELECT column->>'$[0].id' FROM table;
+```
 
 ## Export Data
 ### Export Data with SELECT Command
