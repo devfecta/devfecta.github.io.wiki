@@ -6,7 +6,7 @@ GRANT ALL PRIVILEGES ON * . * TO '<newuser>'@'localhost';
 FLUSH PRIVILEGES;
 ```
 ## Reset Password
-Create a file named mysql-init.txt, and add the follow to it.
+Create a file named *mysql-init.txt*, and add the follow to it.
 ```
 ALTER USER 'root'@'localhost' IDENTIFIED BY '<new-password>';
 ```
