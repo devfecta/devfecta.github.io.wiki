@@ -5,7 +5,25 @@ CREATE USER '<newuser>'@'localhost' IDENTIFIED BY '<password>';
 GRANT ALL PRIVILEGES ON * . * TO '<newuser>'@'localhost';
 FLUSH PRIVILEGES;
 ```
-
+## Reset Password
+Create a file named mysql-init.txt, and add the follow to it.
+```
+ALTER USER 'root'@'localhost' IDENTIFIED BY '<new-password>';
+```
+Stop the MySQL Server
+```
+sudo service mysql stop
+sudo service mysql status // Make sure it has stopped.
+```
+Run the *mysqld* command.
+```
+mysqld --init-file=./mysql-init.txt
+```
+Start the MySQL Server
+```
+sudo service mysql start
+sudo service mysql status // Make sure it is running again.
+```
 # SELECT
 Compare 1 value to a combination of 2 columns.
 ```
