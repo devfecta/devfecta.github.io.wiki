@@ -1,3 +1,4 @@
+# User Management
 ## Create User
 ```
 CREATE USER '<newuser>'@'localhost' IDENTIFIED BY '<password>';
@@ -5,7 +6,7 @@ GRANT ALL PRIVILEGES ON * . * TO '<newuser>'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
-## SELECT
+# SELECT
 Compare 1 value to a combination of 2 columns.
 ```
 SELECT * FROM table WHERE (SELECT CONCAT(column1, ' ', column2)) LIKE "%value%";
@@ -21,13 +22,18 @@ SELECT column->>'$[*].id' FROM table;
 SELECT column->>'$[0].id' FROM table;
 ```
 
-## Export Data
-### Export Data with SELECT Command
+# Export Data
+## Export Data with SELECT Command
 ```
 mysql -u <username> -p <database> -e "SELECT <column> FROM <table>" > ~/<file>.txt
 ```
-## Import Data
-### Import Data using SQL File
+# Import Data
+## Import Data using SQL File
 ```
 mysql -u <username> -p <database> < <file>.sql
+```
+# Database Information
+## Get the Size of Databases
+```
+SELECT table_schema AS "Database", ROUND(SUM(data_length + index_length) / 1024 / 1024, 2) AS "Size (MB)" FROM information_schema.TABLES GROUP BY table_schema; 
 ```
