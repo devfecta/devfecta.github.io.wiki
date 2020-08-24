@@ -41,6 +41,10 @@ SELECT column->>'$[0].id' FROM table;
 ```
 
 # Export Data
+## Standard Export
+```
+mysqldump -u <username> -p <database-name> > <filename>.sql
+```
 ## Export Data with SELECT Command
 ```
 mysql -u <username> -p <database> -e "SELECT <column> FROM <table>" > ~/<file>.txt
