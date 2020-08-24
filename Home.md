@@ -1,14 +1,2 @@
 # DevFecta Wiki
-* [Amazon Web Services](/devfecta/devfecta.github.io/wiki/Amazon-Web-Services)
-* [Angular](/devfecta/devfecta.github.io/wiki/Anuglar)
-* [CSS](/devfecta/devfecta.github.io/wiki/CSS)
-* [Git](/devfecta/devfecta.github.io/wiki/Git)
-* HTML
-* [JavaScript](/devfecta/devfecta.github.io/wiki/JavaScript)
-* jQuery
-* MySQL
-* [NPM](/devfecta/devfecta.github.io/wiki/NPM)
-* [PHP](/devfecta/devfecta.github.io/wiki/PHP)
-* [Postman](/devfecta/devfecta.github.io/wiki/Postman)
-* [TypeScript](/devfecta/devfecta.github.io/wiki/TypeScript)
-* [WordPress](/devfecta/devfecta.github.io/wiki/WordPress)
+This is just a collection of notes I have put together over the years of languages and applications I've used developing websites.
