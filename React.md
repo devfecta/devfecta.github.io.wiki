@@ -11,6 +11,10 @@ This will create a folder for the project, and create files and folders for the 
 ```
 npm init react-app <project folder name>
 ```
+## Optional Dependencies
+```
+npm install --save bootstrap react-icons lodash jquery popper.js moment react-moment
+```
 ### Modify package.json File
 Before you build the project make sure to add a value for homepage to the package.json file in the root folder of the project. This will allow you to run the web app without running 'npm start'. 
 ```
