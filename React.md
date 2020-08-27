@@ -11,7 +11,7 @@ This will create a folder for the project, and create files and folders for the 
 ```
 npm init react-app <project folder name>
 ```
-## Optional Dependencies
+### Optional Dependencies
 ```
 npm install --save bootstrap react-icons lodash jquery popper.js moment react-moment
 ```
