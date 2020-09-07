@@ -63,10 +63,10 @@ git push
 After the repository is cloned:
 ```
 git checkout -b <new branch name> <-- Creates the branch locally and switches the local repository to the new branch.
-git push origin <new branch name> <-- Creates the branch on the remote
 git branch -a <-- View branches and the starred branch is the one you are using.
 git commit -m "<message>"
-git push -u origin <new branch name> <-- Sends files to the new branch.
+git push --set-upstream origin <new branch name> <-- Creates the branch on the remote
+OR git push -u origin <new branch name> <-- Sends files to the new branch.
 
 ```
 ### Move Specific Files From a Development Branch to Master
