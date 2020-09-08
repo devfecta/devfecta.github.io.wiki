@@ -51,3 +51,8 @@ certbot certonly --webroot -w /var/www/example/ -d www.example.com -d example.co
 ```
 sudo certbot renew --dry-run
 ```
+#### Renew Certificate
+NOTE: Before you renew the certificate you must stop the Node server, and then restart the server when it is renewed.
+```
+sudo certbot renew --standalone
+```
