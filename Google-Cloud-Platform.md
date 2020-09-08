@@ -30,6 +30,11 @@ gcloud compute scp --recurse "<local-file-path>" "<instance-name>":~
 ```
 gcloud compute scp --recurse "<instance-name>":<remote-directory> <local-directory>
 ```
+### Switching Accounts
+```
+gcloud config configuration list
+gcloud config configuration activate <name>
+```
 ## Connecting to MySQL with Remote Access
 ### Modify MySQL Config File
 1. Locate the config file.
