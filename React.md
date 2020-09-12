@@ -19,6 +19,8 @@ npm install --save bootstrap react-icons lodash jquery popper.js moment react-mo
 Before you build the project make sure to add a value for homepage to the package.json file in the root folder of the project. This will allow you to run the web app without running 'npm start'. 
 ```
 "homepage": "./",
+
+"homepage": "https://<username>.github.io",
 ```
 
 # Build Project
