@@ -21,6 +21,18 @@ Create a *.maintenance* file and put it in the site's root directory. This file 
 ```
 <?php $upgrading = time(); ?>
 ```
+## Security
+Move the wp-config.php file up a directory, and replace the code in the wp-config.php file with this code in the WordPress root directory.
+```
+<?php
+/** Absolute path to the WordPress directory. */
+if ( !defined('ABSPATH') )
+    define('ABSPATH', dirname(__FILE__) . '/');
+
+/** Location of your WordPress configuration. */
+require_once(ABSPATH . '../wp-config.php');
+?>
+```
 ## Permissions
 Change WordPress directory ownership to *www-data* to make any updates and/or installations:
 ```
