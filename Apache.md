@@ -1,3 +1,8 @@
+## Installation
+```
+sudo apt install -y apache2
+```
+
 ## Apache2 Configuration
 Copy the available sites configuration file and edit it.
 ```
