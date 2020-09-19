@@ -1,6 +1,6 @@
 ## Installation
 ```
-sudo apt install -y apache2
+sudo apt -y install apache2
 ```
 
 ## Apache2 Configuration
