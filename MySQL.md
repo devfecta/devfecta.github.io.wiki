@@ -59,3 +59,28 @@ mysql -u <username> -p <database> < <file>.sql
 ```
 SELECT table_schema AS "Database", ROUND(SUM(data_length + index_length) / 1024 / 1024, 2) AS "Size (MB)" FROM information_schema.TABLES GROUP BY table_schema; 
 ```
+# JOIN(s)
+Select all of the rows in TableA and matched rows in TableB.
+```
+SELECT * FROM TableA LEFT JOIN TableB ON TableA.ID=TableB.ID;
+```
+
+Select only rows from TableA that are matched in TableB. 
+```
+SELECT * FROM TableA LEFT JOIN TableB ON TableA.ID=TableB.ID WHERE TableB.ID IS NULL;
+```
+
+Select all of the rows in TableB and matched rows in TableA.
+```
+SELECT * FROM TableA RIGHT JOIN TableB ON TableA.ID=TableB.ID;
+```
+
+Select only rows from TableB that are matched in TableA.
+```
+SELECT * FROM TableA RIGHT JOIN TableB ON TableA.ID=TableB.ID WHERE TableA.ID IS NULL;
+```
+
+Select only rows that exist in both TableA and TableB.
+```
+SELECT * FROM TableA INNER JOIN TableB ON TableA.ID=TableB.ID;
+```
