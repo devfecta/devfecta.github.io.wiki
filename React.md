@@ -1,5 +1,4 @@
-# React with PHP Environment Setup
-## Windows
+# Windows
 1. Install Node.js and NPM by going to nodejs.org to download the latest version.
 2. Open Node.js Command Prompt application that was installed.
 3. Run the command *npm install -g create-react-app*
@@ -7,15 +6,15 @@
 
 This will create a folder for the project, and create files and folders for the project.
 
-## Linux
+# Linux
 ```
 npm init react-app <project folder name>
 ```
-### Optional Dependencies
+## Optional Dependencies
 ```
 npm install --save bootstrap react-icons lodash jquery popper.js moment react-moment
 ```
-### Modify package.json File
+## Modify package.json File
 Before you build the project make sure to add a value for homepage to the package.json file in the root folder of the project. This will allow you to run the web app without running 'npm start'. 
 ```
 "homepage": "./",
