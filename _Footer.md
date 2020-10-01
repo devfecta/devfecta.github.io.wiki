@@ -1,1 +1,1 @@
-![Devfecta](/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png)
+![Devfecta](/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png =50x)
