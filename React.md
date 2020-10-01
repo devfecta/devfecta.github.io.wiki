@@ -61,7 +61,15 @@ npm install tsutils --save-dev
     }
 ]
 ```
-## Fetching Data
+## Creating State
+```
+constructor() {
+    this.state = {
+        jsonObject: []
+    }
+}
+```
+## Fetching Data and Set State
 ```
 fetch('./data.json') // or API Endpoint
 .then(data => data.json())
