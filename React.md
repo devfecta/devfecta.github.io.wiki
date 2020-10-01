@@ -70,6 +70,10 @@ constructor() {
     }
 }
 ```
+## Binding Local Methods to this
+```
+this.localMethod = this.localMethod.bind(this);
+```
 ## Fetching Data and Set State
 ```
 fetch('./data.json') // File in the public folder or API Endpoint.
