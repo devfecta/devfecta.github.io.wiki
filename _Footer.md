@@ -1,1 +1,1 @@
-![Devfecta](/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png){:width=50%}
+![Devfecta](/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png){:width="50px"}
