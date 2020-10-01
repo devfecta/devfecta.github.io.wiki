@@ -46,5 +46,34 @@ npm i @typescript-eslint/eslint-plugin --save-dev
 npm install @typescript-eslint/parser --save-dev
 
 npm install tsutils --save-dev
-
+```
+# Working with JSON
+### Sample JSON
+```
+[
+    {
+        numberProperty: 1,
+        stringProperty: "String 1",
+        arrayProperty: ["Array Value 1", "Array Value 2", "Array Value 3"],
+        objectProperty: [{id: 1, text: "Object Value 1"}],
+        booleanProperty: true,
+        nullProperty: null
+    }
+]
+```
+## Fetching Data
+```
+fetch('./data.json') // or API Endpoint
+.then(data => data.json())
+.then(json => {
+    const items = json.map(item => {
+         item.id= this.state.lastIndex;
+         this.setState({ lastIndex: this.state.lastIndex + 1 });
+         return item;
+    });
+    // 
+    this.setState({
+        myAppointments: apts
+    });
+});
 ```
