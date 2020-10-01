@@ -1,1 +1,2 @@
 ![Devfecta](/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png | width=50px)
+<img src="/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png" alt="DevFecta" style="width:auto; height: 50px" />
