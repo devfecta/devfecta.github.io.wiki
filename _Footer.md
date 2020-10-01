@@ -1,1 +1,1 @@
-<img src="/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png" alt="DevFecta" width="auto" height="30px" />
+<img src="/devfecta/devfecta.github.io/blob/master/public/images/Devfecta-Logo.png" alt="DevFecta" width="auto" height="50px" />
