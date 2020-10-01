@@ -52,7 +52,7 @@ npm install tsutils --save-dev
 ```
 [
     {
-        numberProperty: 1,
+        numberProperty: 0,
         stringProperty: "String 1",
         arrayProperty: ["Array Value 1", "Array Value 2", "Array Value 3"],
         objectProperty: [{id: 1, text: "Object Value 1"}],
@@ -65,23 +65,24 @@ npm install tsutils --save-dev
 ```
 constructor() {
     this.state = {
-        jsonObject: []
+        jsonObject: [],
+        lastIndex: 0
     }
 }
 ```
 ## Fetching Data and Set State
 ```
-fetch('./data.json') // or API Endpoint
+fetch('./data.json') // File in the public folder or API Endpoint.
 .then(data => data.json())
 .then(json => {
     const items = json.map(item => {
-         item.id= this.state.lastIndex;
-         this.setState({ lastIndex: this.state.lastIndex + 1 });
+         item.recordId = this.state.lastIndex; // Create a record ID based off of the lastIndex property in the state object.
+         this.setState({ lastIndex: this.state.lastIndex + 1 }); // Increments and updates the lastIndex property in the state object.
          return item;
     });
     // 
     this.setState({
-        myAppointments: apts
+        jsonObject: items // Sets the jsonObject property in the state object to the newly mapped object.
     });
 });
 ```
