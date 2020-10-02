@@ -61,7 +61,23 @@ npm install tsutils --save-dev
     }
 ]
 ```
-## Creating State
+## Fetching Data and Set State
+```
+fetch('./data.json') // File in the public folder or API Endpoint.
+.then(data => data.json())
+.then(json => {
+    const items = json.map(item => {
+         item.recordId = this.state.lastIndex; // Create a record ID based off of the lastIndex property in the state object.
+         this.setState({ lastIndex: this.state.lastIndex + 1 }); // Increments and updates the lastIndex property in the state object.
+         return item;
+    });
+    // 
+    this.setState({
+        jsonObject: items // Sets the jsonObject property in the state object to the newly mapped object.
+    });
+});
+```
+# Creating State
 ```
 constructor() {
     this.state = {
@@ -70,7 +86,7 @@ constructor() {
     }
 }
 ```
-## Binding Local Methods to this
+# Binding Local Methods to this
 ### Bind in Constructor (Recommended)
 ```
 constructor() {
@@ -99,20 +115,4 @@ localMethod = () => {}
 render() {
     return <componentName propOrEventHandler={this.localMethod} />
 }
-```
-## Fetching Data and Set State
-```
-fetch('./data.json') // File in the public folder or API Endpoint.
-.then(data => data.json())
-.then(json => {
-    const items = json.map(item => {
-         item.recordId = this.state.lastIndex; // Create a record ID based off of the lastIndex property in the state object.
-         this.setState({ lastIndex: this.state.lastIndex + 1 }); // Increments and updates the lastIndex property in the state object.
-         return item;
-    });
-    // 
-    this.setState({
-        jsonObject: items // Sets the jsonObject property in the state object to the newly mapped object.
-    });
-});
 ```
