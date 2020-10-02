@@ -71,8 +71,33 @@ constructor() {
 }
 ```
 ## Binding Local Methods to this
+Bind in Constructor (Recommended)
 ```
-this.localMethod = this.localMethod.bind(this);
+constructor() {
+    this.localMethod = this.localMethod.bind(this);
+}
+
+localMethod() {}
+
+render() {
+    return <componentName propOrEvent={this.localMethod.bind(this)} />
+}
+```
+Bind in Render Method
+```
+localMethod() {}
+
+render() {
+    return <componentName propOrEvent={this.localMethod.bind(this)} />
+}
+```
+Class Property
+```
+localMethod = () => {}
+
+render() {
+    return <componentName propOrEvent={this.localMethod} />
+}
 ```
 ## Fetching Data and Set State
 ```
