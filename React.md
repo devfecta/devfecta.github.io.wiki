@@ -71,9 +71,10 @@ constructor() {
 }
 ```
 ## Binding Local Methods to this
-Bind in Constructor (Recommended)
+### Bind in Constructor (Recommended)
 ```
 constructor() {
+    super();
     this.localMethod = this.localMethod.bind(this);
 }
 
@@ -83,7 +84,7 @@ render() {
     return <componentName propOrEvent={this.localMethod.bind(this)} />
 }
 ```
-Bind in Render Method
+### Bind in Render Method
 ```
 localMethod() {}
 
@@ -91,7 +92,7 @@ render() {
     return <componentName propOrEvent={this.localMethod.bind(this)} />
 }
 ```
-Class Property
+### Class Property
 ```
 localMethod = () => {}
 
