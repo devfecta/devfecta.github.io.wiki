@@ -98,6 +98,17 @@ addToState(item) {
     });
 }
 ```
+## Update JSON in State
+```
+updateInState(propertyName, propertyValue, id) {
+    let tempJsonObject = this.state.jsonObject;
+    let itemIndex = findIndex(this.state.jsonObject, {recordId: id}); // lodash findIndex searches for a matching property then returns it's index.
+    tempJsonObject[indexIndex][propertyName] = propertyValue; // Sets new value to the JSON property.
+    this.setState({
+        jsonObject: tempJsonObject, // Sets the JSON object value to the updated temporary JSON object.
+    });
+}
+```
 # Binding Local Methods to this
 ### Bind in Constructor (Recommended)
 ```
