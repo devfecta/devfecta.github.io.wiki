@@ -81,7 +81,7 @@ constructor() {
 localMethod() {}
 
 render() {
-    return <componentName propOrEvent={this.localMethod.bind(this)} />
+    return <componentName propOrEventHandler={this.localMethod.bind(this)} />
 }
 ```
 ### Bind in Render Method
@@ -89,7 +89,7 @@ render() {
 localMethod() {}
 
 render() {
-    return <componentName propOrEvent={this.localMethod.bind(this)} />
+    return <componentName propOrEventHandler={this.localMethod.bind(this)} />
 }
 ```
 ### Class Property
@@ -97,7 +97,7 @@ render() {
 localMethod = () => {}
 
 render() {
-    return <componentName propOrEvent={this.localMethod} />
+    return <componentName propOrEventHandler={this.localMethod} />
 }
 ```
 ## Fetching Data and Set State
