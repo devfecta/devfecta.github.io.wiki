@@ -109,6 +109,16 @@ updateInState(propertyName, propertyValue, id) {
     });
 }
 ```
+## Remove JSON from State
+```
+removeFromState(item) {
+    let tempJsonObject = this.state.jsonObject;
+    tempJsonObject = without(tempJsonObject, item); // lodash without removes a matching object then returns an update object.
+    this.setState({
+        jsonObject: tempJsonObject, // Sets the JSON object value to the updated temporary JSON object.
+    });
+}
+```
 # Binding Local Methods to this
 ### Bind in Constructor (Recommended)
 ```
