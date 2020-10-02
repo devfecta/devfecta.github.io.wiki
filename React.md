@@ -47,6 +47,15 @@ npm install @typescript-eslint/parser --save-dev
 
 npm install tsutils --save-dev
 ```
+# Creating State
+```
+constructor() {
+    this.state = {
+        jsonObject: [],
+        lastIndex: 0
+    }
+}
+```
 # Working with JSON
 ### Sample JSON
 ```
@@ -77,13 +86,16 @@ fetch('./data.json') // File in the public folder or API Endpoint.
     });
 });
 ```
-# Creating State
+## Add JSON to State
 ```
-constructor() {
-    this.state = {
-        jsonObject: [],
-        lastIndex: 0
-    }
+addToState(item) {
+    let tempJsonObject = this.state.jsonObject;
+    item.recordId = this.state.lastIndex;
+    tempJsonObject.unshift(item); // Add the new item to the temporary JSON object.
+    this.setState({
+        jsonObject: tempJsonObject, // Sets the JSON object value to the updated temporary JSON object.
+        lastIndex: this.state.lastIndex + 1; // Increases the item/index count.
+    });
 }
 ```
 # Binding Local Methods to this
