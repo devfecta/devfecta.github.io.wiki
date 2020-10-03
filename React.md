@@ -12,8 +12,10 @@ npm init react-app <project folder name>
 ```
 # Configuration
 ## Optional Dependencies
+*popper.js* needs to be in there for Bootstrap 4
 ```
-npm install --save bootstrap react-icons lodash jquery popper.js moment react-moment
+npm install --save typescript popper.js bootstrap @popperjs/core react-icons lodash jquery moment react-moment
+
 ```
 ## Modify package.json File
 Before you build the project make sure to add a value for homepage to the package.json file in the root folder of the project. This will allow you to run the web app without running 'npm start'. 
