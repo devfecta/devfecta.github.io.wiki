@@ -130,7 +130,7 @@ constructor() {
 localMethod() {}
 
 render() {
-    return <componentName propOrEventHandler={this.localMethod.bind(this)} />
+    return <componentName propOrEventHandler={this.localMethod()} />
 }
 ```
 ### Bind in Render Method
