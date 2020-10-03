@@ -111,10 +111,15 @@ sudo docker ps
 // All Processes
 sudo docker ps -a
 ```
-## Remove Stopped Containers from the Processes List
+## Remove Stopped Container from the Processes List
+NAMES = Container Name
 ```
-NAME = Container Name
 sudo docker rm <container name>
+```
+## Remove All Stopped Containers from the Processes List
+```
+sudo docker rm $(sudo docker ps -a -q)
+
 ```
 # Networking
 ### List Networks
