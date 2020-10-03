@@ -1,3 +1,14 @@
+# Install Node.js (Linux)
+```
+sudo apt install nodejs
+```
+## Install a Specific Version
+Installs the PPA to get the specified version.
+```
+curl -sL https://deb.nodesource.com/setup_14.x -o nodesource_setup.sh
+sudo bash nodesource_setup.sh
+sudo apt install nodejs
+```
 ### Update NodeJS
 Latest Stable Version
 ```
