@@ -151,3 +151,14 @@ render() {
     return <componentName propOrEventHandler={this.localMethod} />
 }
 ```
+# React Docker
+Run a built app in detached mode on local port 81.
+```
+sudo docker run -d -it -p 81:5000 devfecta:0.1 serve -s app
+```
+Re-attach the app to the terminal to stop the app.
+```
+sudo docker attach <container name> 
+OR
+sudo docker stop <container name> // Stops the container 
+```
