@@ -55,10 +55,14 @@ sudo docker pull <image tag name>
 ```
 sudo docker images
 ```
-## Remove Images from the Processes List
+## Remove an Image
 Make sure all containers are stopped.
 ```
 sudo docker rmi <image name>
+```
+## Remove All Images
+```
+sudo docker rmi $(sudo docker images -q)
 ```
 # Docker Containers
 ## Inspect Container Properties
@@ -119,7 +123,6 @@ sudo docker rm <container name>
 ## Remove All Stopped Containers from the Processes List
 ```
 sudo docker rm $(sudo docker ps -a -q)
-
 ```
 # Networking
 ### List Networks
