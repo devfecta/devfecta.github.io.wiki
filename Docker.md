@@ -271,6 +271,10 @@ docker save -o <archive-name>.tar.gz <image-name>:<tag> <image2-name>:<tag>
 docker load -i <archive-name>.tar.gz
 ```
 ## MySQL
+### Create a Volume for MySQL
+```
+docker volume create <volume name>
+```
 ### Starting a MySQL Container with a Persistent Database
 ```
 docker run -d -p 3306:3306 -v <local volume>:/var/lib/mysql --name <container name> -e MYSQL_ROOT_PASSWORD=<root password> <image name>
