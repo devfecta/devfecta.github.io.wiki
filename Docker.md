@@ -273,7 +273,7 @@ docker load -i <archive-name>.tar.gz
 ## MySQL
 ### Starting a MySQL Container with a Persistent Database
 ```
-docker run -d -p 3306:3306 -v <local volume>:/var/lib/mysql --name <container name> -e MYSQL_ROOT_PASSWORD=<root password> <container name>
+docker run -d -p 3306:3306 -v <local volume>:/var/lib/mysql --name <container name> -e MYSQL_ROOT_PASSWORD=<root password> <image name>
 ```
 ### Accessing a Running MySQL Container
 ```
