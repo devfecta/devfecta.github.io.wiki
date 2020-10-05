@@ -270,6 +270,15 @@ docker save -o <archive-name>.tar.gz <image-name>:<tag> <image2-name>:<tag>
 ```
 docker load -i <archive-name>.tar.gz
 ```
+## MySQL
+### Starting a MySQL Container with a Persistent Database
+```
+docker run -d -p 3306:3306 -v <local volume>:/var/lib/mysql --name <container name> -e MYSQL_ROOT_PASSWORD=<root password> <container name>
+```
+### Accessing a Running MySQL Container
+```
+docker exec -it <container name> bash
+```
 ## Installing Utilities in an Ubuntu Container
 ### Installing Nano
 ```
