@@ -18,6 +18,6 @@ sudo kill -9 <PID>
 # Make a Bootable USB Drive from an ISO
 ```
 umount /dev/sdb*  // Unmount the drive.
-sudo mkfs.vfat -t /dev/sdb –I  // Format the drive.
+sudo mkfs.ext4 -t /dev/sdb –I  // Format the drive.
 sudo dd if=<location and name of ISO file> of=<location of the USB drive Example: /dev/sdb> status="progress" bs=4M; sync
 ```
