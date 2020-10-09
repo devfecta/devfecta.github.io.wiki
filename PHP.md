@@ -14,18 +14,7 @@ dpkg -l | grep php | tee packages.txt
 ```
 ## Recommended
 ```
--mysql
--xml
--xmlrpc 
--curl 
--gd 
--imagick 
--dev 
--imap 
--mbstring 
--soap 
--zip 
--intl
+php-mysql php-xml php-xmlrpc php-curl php-gd php-imagick php-dev php-imap php-mbstring php-soap php-zip php-intl
 ```
 # PDO
 ## Install MySQL PDO Extension
