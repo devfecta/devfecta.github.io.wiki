@@ -16,6 +16,7 @@ ps aux | grep node
 sudo kill -9 <PID>
 ```
 # Make a Bootable USB Drive from an ISO
+Make sure to verify the drive's location beforehand.
 ```
 umount /dev/sdb*  // Unmount the drive.
 sudo mkfs.ext4 -t /dev/sdb –I  // Format the drive.
