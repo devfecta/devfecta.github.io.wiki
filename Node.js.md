@@ -81,9 +81,20 @@ npm install --save express
 ```
 npm install --save-dev @babel/core @babel/node @babel/preset-env
 ```
-When using Babel to run the server use *npx babel-node \<location of the server.js\>*
-
+When using Babel use this command to start the server:
+```
+npx babel-node <location of the server.js>
+```
 ### Handling Post Data
 ```
 npm install --save body-parser
+```
+### Nodemon
+Watches for file changes then restarts the node server after a change is saved.
+```
+npm install --save-dev nodemon
+```
+Once Nodemon is installed use:
+```
+npx nodemon --exec <command used to start the server>
 ```
