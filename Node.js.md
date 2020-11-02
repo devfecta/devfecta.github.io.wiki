@@ -98,3 +98,10 @@ Once Nodemon is installed use:
 ```
 npx nodemon --exec <command used to start the server>
 ```
+To make the server's run command shorter add this to the scripts property in server's package.json file.
+```
+"scripts": {
+    "start": "npx nodemon --exec npx babel-node src/server.js"
+  }
+```
+Now to start the sever just run *npm start*
