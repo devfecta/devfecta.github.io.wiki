@@ -82,6 +82,7 @@ npm install --save express
 npm install --save-dev @babel/core @babel/node @babel/preset-env
 ```
 When using Babel to run the server use *npx babel-node <location of the server.js>*
+
 ### Handling Post Data
 ```
 npm install --save body-parser
