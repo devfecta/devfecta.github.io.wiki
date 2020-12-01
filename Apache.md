@@ -61,6 +61,10 @@ sudo systemctl restart apache2
 sudo a2ensite default-ssl
 sudo systemctl reload apache2
 ```
+## List All Enabled Virtual Hosts
+```
+apache2ctl -S
+```
 ## Change Apache Port
 The location of the ports file may vary, but this is the standard directory.
 ```
