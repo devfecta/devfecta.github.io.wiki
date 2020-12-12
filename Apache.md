@@ -51,7 +51,7 @@ DocumentRoot /var/www/<site-directory>
 SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt
 SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
 ```
-Enable the configuration.
+### Enable the configuration.
 ```
 sudo a2enmod ssl
 sudo a2enmod rewrite
@@ -59,8 +59,40 @@ sudo apache2ctl configtest
 sudo systemctl restart apache2
 
 sudo a2ensite default-ssl
-sudo systemctl reload apache2
+sudo systemctl restart apache2
 ```
+
+## Configure SSL on Local Machine
+This example includes hosting multiple sites on one Apache server.
+```
+sudo cp /etc/apache2/sites-available/default-ssl.conf /etc/apache2/sites-available/<domanin-name>-ssl.conf
+```
+Edit these properties.
+```
+ServerAdmin <test@example.com>
+ServerName www.<domain-name>
+DocumentRoot /var/www/html/<domain-name>
+
+SSLCertificateFile      <location-of-the-pem-file>  /etc/letsencrypt/live/example.com/chain.pem
+SSLCertificateKeyFile   <location-of-the-pem/key-file>  /etc/letsencrypt/live/example.com/key.pem
+
+BrowserMatch "MSIE [2-6]" \
+                nokeepalive ssl-unclean-shutdown \
+                downgrade-1.0 force-response-1.0
+```
+
+### Enable the configuration.
+```
+sudo a2enmod ssl
+sudo a2enmod rewrite
+sudo apache2ctl configtest
+sudo systemctl restart apache2
+
+sudo a2ensite <domain-name>-ssl
+sudo systemctl restart apache2
+```
+
+
 ## List All Enabled Virtual Hosts
 ```
 apache2ctl -S
