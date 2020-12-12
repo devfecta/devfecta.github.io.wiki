@@ -12,9 +12,10 @@ sudo nano /etc/apache2/sites-available/<site-name>.conf
 ```
 At a minimum add this to the new *<site-name>.conf* file in the VirtualHost block.
 ```
-ServerName localhost
 ServerAdmin webmaster@localhost
-DocumentRoot /var/www/<site-directory>
+ServerName www.<domain-name>
+ServerAlias <domain-name>
+DocumentRoot /var/www/html/<site-directory/domain-name>
 
 <Directory /var/www/<site-directory> >
         AllowOverride All
