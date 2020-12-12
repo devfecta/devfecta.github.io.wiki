@@ -62,8 +62,28 @@ sudo a2ensite default-ssl
 sudo systemctl restart apache2
 ```
 
-## Configure SSL on Local Machine
+## Configure SSL on the Web Server
 This example includes hosting multiple sites on one Apache server.
+### Install CertBot (Cloudflare)
+```
+sudo snap install core; sudo snap refresh core
+sudo apt remove certbot
+sudo snap install --classic certbot
+sudo ln -s /snap/bin/certbot /usr/bin/certbot
+sudo snap set certbot trust-plugin-with-root=ok
+sudo snap install certbot-dns-cloudflare
+```
+### Create a Credentials File (Cloudflare)
+```
+mkdir ~/.ssl/certbot
+nano ~/.ssl/certbot/cloudflare.ini
+dns_cloudflare_api_token = <token>  // Get API token from Cloudflare
+```
+### Install SSL Certificate (Cloudflare)
+```
+sudo certbot certonly --dns-cloudflare --dns-cloudflare-credentials ~/.ssl/certbot/cloudflare.ini --dns-cloudflare-propagation-seconds 60 -d <domain-name> -d www.<domain-name> -i apache
+```
+
 ```
 sudo cp /etc/apache2/sites-available/default-ssl.conf /etc/apache2/sites-available/<domanin-name>-ssl.conf
 ```
