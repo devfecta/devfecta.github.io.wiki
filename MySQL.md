@@ -49,7 +49,7 @@ mysqldump -u <username> -p <database-name> > <filename>.sql
 ```
 mysql -u <username> -p <database> -e "SELECT <column> FROM <table>" > ~/<file>.txt
 ```
-## Export Data with INTO OUTFILE Permission
+## Export Data to CSV with INTO OUTFILE Permission
 ```
 SELECT * FROM <table-name> INTO OUTFILE '\tmp\export.csv' FIELDS ENCLOSED BY '"' TERMINATED BY ';' ESCAPED BY '"' LINES TERMINATED BY '\r\n';
 ```
