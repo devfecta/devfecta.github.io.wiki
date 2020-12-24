@@ -1,3 +1,7 @@
+### Change Time Zone
+```
+sudo dpkg-reconfigure tzdata
+```
 ### Get LSB (Linux Standard Base) and distribution-specific information
 ```
 lsb_release -a
