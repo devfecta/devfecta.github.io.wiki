@@ -288,3 +288,7 @@ docker exec -it <container name> bash
 ```
 apt install vim nano
 ```
+# Examples
+```
+sudo docker run -it -p 5000:80 php:apache-buster bash
+```
