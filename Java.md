@@ -108,9 +108,7 @@ Function<DataType In, DataType Returned> functionName = (valueIn) -> {
 };
 
 arrayList = arrayList.stream().map(functionName).collect(Collectors.toList());
-
 OR
-
 List<DataType> newArrayList = arrayList.stream().map(functionName).collect(Collectors.toList());
 ```
 ## Filtering Lists
@@ -120,10 +118,21 @@ import java.util.function.Predicate;
 
 Predicate<DataType> functionName = (valueIn) -> valueIn.id % 2 == 0;
 arrayList = arrayList.stream().filter(functionName).collect(Collectors.toList());
-
 OR
-
 List<DataType> newArrayList = arrayList.stream().filter(functionName).collect(Collectors.toList());
+```
+```
+import java.util.function.Function;
+import java.util.stream.Collectors;
+import java.util.function.Predicate;
+
+Function<*DataType In*, *Predicate<DataType*> Returned> functionName = (valueIn) -> {
+    return (predicateValue) -> predicateValue.id.length() > valueIn;
+};
+
+Predicate<DataType> predicateFunctionName = functionName.apply(3);
+
+arrayList = arrayList.stream().filter(predicateFunctionName).collect(Collectors.toList());
 ```
 # Database
 ## Install MySQL and Create a New User with Password
