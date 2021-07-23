@@ -113,6 +113,19 @@ OR
 
 List<DataType> newArrayList = arrayList.stream().map(functionName).collect(Collectors.toList());
 ```
+## Filtering Lists
+```
+import java.util.stream.Collectors;
+import java.util.function.Predicate;
+
+Predicate<DataType> functionName = (valueIn) -> valueIn.id % 2 == 0;
+arrayList = arrayList.stream().filter(functionName).collect(Collectors.toList());
+
+OR
+
+List<DataType> newArrayList = arrayList.stream().filter(functionName).collect(Collectors.toList());
+```
+# Database
 ## Install MySQL and Create a New User with Password
 ```
 sudo apt install mysql-server
