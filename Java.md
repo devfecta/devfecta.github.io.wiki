@@ -126,7 +126,7 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 import java.util.function.Predicate;
 
-Function<*DataType In*, *Predicate<DataType*> Returned> functionName = (valueIn) -> {
+Function<DataType In, Predicate<DataType> Returned> functionName = (valueIn) -> {
     return (predicateValue) -> predicateValue.id.length() > valueIn;
 };
 
