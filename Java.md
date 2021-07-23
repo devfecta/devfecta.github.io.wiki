@@ -96,6 +96,23 @@ Copy these roles and user nodes into the file and enter a password:
   <user username="admin" password="<password>" roles="admin-gui, manager-gui"/>
 </tomcat-users>
 ```
+# Arrays and Collections
+## Mapping Lists
+```
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+Function<DataType In, DataType Returned> functionName = (valueIn) -> {
+    valueIn.value = valueIn.value * 2;
+    return valueIn;
+};
+
+arrayList = arrayList.stream().map(functionName).collect(Collectors.toList());
+
+OR
+
+List<DataType> newArrayList = arrayList.stream().map(functionName).collect(Collectors.toList());
+```
 ## Install MySQL and Create a New User with Password
 ```
 sudo apt install mysql-server
