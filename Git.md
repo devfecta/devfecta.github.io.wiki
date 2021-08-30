@@ -176,3 +176,11 @@ git commit -m "<message>"
 git remote add origin <remote repository URL>
 git push origin master
 ```
+# Logs
+## Exporting to a File
+Exports a tab separated CSV file. (%x09 = \t)
+https://git-scm.com/docs/git-log#_pretty_formats 
+[--pretty=format](https://git-scm.com/docs/git-log#_pretty_formats)
+```
+git log --since="2021-05-01" --pretty=format:"%h%x09%an%x09%ar%x09%s" > ~/Desktop/log.csv
+```
