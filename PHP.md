@@ -114,14 +114,14 @@ sudo nano /etc/php/<version number>/apache2/php.ini
 ```
 Set error_reporting to: 
 ```
-error_reporting = E_ALL ^ E_NOTICE ^ E_WARNING
+error_reporting = E_ALL & E_NOTICE & E_WARNING
 
 Set display_errors to: 
 display_errors = On
 ```
 Report all errors except E_NOTICE:
 ```
-error_reporting(E_ALL & ~E_NOTICE);
+error_reporting = E_ALL & ~E_NOTICE;
 ```
 Restart Apache for changes to take effect.
 ```
