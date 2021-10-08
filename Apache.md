@@ -180,3 +180,11 @@ User-agent: *
 Disallow: /<directory-name>/
 Disallow: /<file-name>/
 ```
+
+## Setting Up a New Website SSL Certificate REVISIT WIP
+- Point IP to the new server
+- Config /etc/apache2/sites-available/example.com.conf
+- Disable site, if not already - sudo a2dissite example.com
+- sudo certbot --apache -d example.com -d www.example.com
+- Enable site - sudo a2ensite example.com
+- Restart Apache - sudo systemctl restart apache2
