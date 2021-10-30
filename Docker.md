@@ -14,6 +14,16 @@ docker commit <current container name or ID> <new container name>:<tag name>
 ```
 ## Create a Dockerfile
 ```
+FROM <Image Name from DockerHub>:<Image Version>
+ENV <Variable Name>=<Variable Value>
+RUN <Command(s) Ran Inside Container>
+RUN <Command(s) Ran Inside Container>
+COPY <Host Location> <Container Location>
+CMD ["node", "<Copied location>/server.js"] // Command to Start the App
+
+// docker build -t <New Image Name>:<New Image Version> .
+
+//// OLD VERSION
 FROM ubuntu
 RUN apt -y update
 RUN apt install php libapache2-mod-php php-mysql php-gd php-common php-opcache php-mcrypt php-cli php-curl
@@ -224,6 +234,27 @@ AUFS (Ubuntu default), ZFS, BTRFS, Device Mapper, Overlay, and Overlay2
 Used to run multiple images in a stack with a YML file.
 ```
 // docker-compose.yml
+version: 1.0
+services:
+  <Name of Service 1>:
+    image: <Image Name to Pull>
+    ports:
+      - <Container External Port>:<Container Internal Port>
+    volumes:
+      - <Volume Name>:<Volume Location Path on Host>
+    environment:
+      - <Variable Name>=<Variable Value>
+  <Name of Service 2>:
+    image: <Image Name to Pull>
+    ports:
+      - <Container External Port>:<Container Internal Port>
+    environment:
+      - <Variable Name>=<Variable Value>
+volumes: 
+  <Volume Name>:
+    driver: local
+
+//// OLD VERSION
 version: <version number>
 services:
     <key value>: // docker run -d --name=<key value> -p <host port>:<external port> --link <linked --name> <image name>
