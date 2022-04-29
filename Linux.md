@@ -1,3 +1,13 @@
+### Display Issues
+If a monitor isn't displaying correctly after a new install or update.
+Installs all recommended drivers: 
+```
+sudo ubuntu-drivers autoinstall
+```
+Installs a specific drivers: 
+```
+sudo ubuntu-drivers nvidia-driver-510
+```
 ### Change Time Zone
 ```
 sudo dpkg-reconfigure tzdata
