@@ -1,5 +1,6 @@
 ### Display Issues
 If a monitor isn't displaying correctly after a new install or update.
+
 Installs all recommended drivers: 
 ```
 sudo ubuntu-drivers autoinstall
