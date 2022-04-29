@@ -1,13 +1,17 @@
 ### Ubuntu Display Issues
 If a monitor isn't displaying correctly after a new install or update.
 
-Installs all recommended drivers: 
+Identify graphics card model and recommended driver.
+```
+ubuntu-drivers devices
+```
+Install all recommended drivers.
 ```
 sudo ubuntu-drivers autoinstall
 ```
-Installs a specific driver: 
+Install a specific driver.
 ```
-sudo ubuntu-drivers nvidia-driver-510
+sudo apt install nvidia-driver-510
 ```
 ### Change Time Zone
 ```
