@@ -5,7 +5,7 @@ Installs all recommended drivers:
 ```
 sudo ubuntu-drivers autoinstall
 ```
-Installs a specific drivers: 
+Installs a specific driver: 
 ```
 sudo ubuntu-drivers nvidia-driver-510
 ```
