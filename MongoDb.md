@@ -1,5 +1,5 @@
-##Creating Users
-###Create an Admin User
+## Creating Users
+### Create an Admin User
 ```
 use admin;
 
@@ -11,7 +11,7 @@ db.createUser(
   }
 );
 ```
-###Create a Normal User with Read/Write
+### Create a Normal User with Read/Write
 ```
 use <Database Name>;
 db.createUser(
