@@ -1,4 +1,4 @@
-*** Check SDK Version ***
+### Check SDK Version
 ```
 dotnet --list-sdks
 ```
