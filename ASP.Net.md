@@ -11,6 +11,10 @@ dotnet new blazorserver -o BlazorApp --no-https -f <net6.0 or other version>
 ```
 dotnet add package MudBlazor
 ```
+Add the following to _Imports.razor
+```
+@using MudBlazor
+```
 Add the following to the relevant sections of Program.cs
 ```
 using MudBlazor.Services;
