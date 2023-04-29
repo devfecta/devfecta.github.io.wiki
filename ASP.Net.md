@@ -1,1 +1,4 @@
-Under Construction
+*** Check SDK Version
+```
+dotnet --list-sdks
+```
