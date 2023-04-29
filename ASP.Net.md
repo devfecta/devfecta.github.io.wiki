@@ -2,3 +2,16 @@
 ```
 dotnet --list-sdks
 ```
+### Install Blazor
+```
+dotnet new blazorserver -o BlazorApp --no-https -f <net6.0 or other version>
+```
+
+### Add MudBlazor
+```
+dotnet add package MudBlazor
+```
+Add the following to the relevant sections of Program.cs
+
+using MudBlazor.Services;
+builder.Services.AddMudServices();
