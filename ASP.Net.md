@@ -2,6 +2,7 @@
 ```
 dotnet --list-sdks
 ```
+(https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor)[Blazor]
 ### Install Blazor
 ```
 dotnet new blazorserver -o BlazorApp --no-https -f <net6.0 or other version>
