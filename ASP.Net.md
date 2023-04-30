@@ -7,7 +7,7 @@ dotnet --list-sdks
 ```
 dotnet new blazorserver -o BlazorApp --no-https -f <net6.0 or other version>
 ```
-
+[MduBlazor Homepage](https://mudblazor.com)
 ### Add MudBlazor
 ```
 dotnet add package MudBlazor
