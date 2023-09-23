@@ -323,3 +323,6 @@ apt install vim nano
 ```
 sudo docker run -it -p 5000:80 php:apache-buster bash
 ```
+```
+docker cp containerName:/location/in/container /copy/to/location
+```
