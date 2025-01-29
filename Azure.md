@@ -1,3 +1,8 @@
+# Azure DevOps
+[Azure DevOps Login](https://dev.azure.com)
+# Azure Portal
+[Azure Portal Login](https://portal.azure.com)
+
 # Virtual Machine Setup
 ## Setup SSH Connect
 ### Create a SSH Key
