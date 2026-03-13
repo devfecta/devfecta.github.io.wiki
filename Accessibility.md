@@ -17,3 +17,45 @@ On Windows, [Narrator](https://support.microsoft.com/windows/complete-guide-to-n
 
 #### Applications:
 [Colour Contrast Analyser (CCA)](https://www.tpgi.com/color-contrast-checker/)
+
+<label for="radioTooltip1">Radio Button Option 1:</label>
+<input aria-describedby="tooltipDescription1" id="radioTooltip1" type="radio" />
+<label for="radioTooltip2">Radio Button Option 2:</label>
+<input aria-describedby="tooltipDescription1" id="radioTooltip2" type="radio" />
+<div role="tooltip" id="tooltipDescription1">
+  <p>Password Rules:</p>
+  <ul>
+    <li>Minimum of 8 characters</li>
+    <li>
+      Include at least one lowercase letter, one uppercase letter, one number
+      and one special character
+    </li>
+    <li>Unique to this website</li>
+  </ul>
+</div>
+
+<style>
+  [role="tooltip"] {
+  visibility: hidden;
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  background: black;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  /* Give some time before hiding so mouse can exit the input
+  and enter the tooltip */
+  transition: visibility 0.5s;
+}
+[aria-describedby]:hover,
+[aria-describedby]:focus {
+  position: relative;
+}
+[aria-describedby]:hover + [role="tooltip"],
+[aria-describedby]:focus + [role="tooltip"],
+[role="tooltip"]:hover,
+[role="tooltip"]:focus {
+  visibility: visible;
+}
+</style>
